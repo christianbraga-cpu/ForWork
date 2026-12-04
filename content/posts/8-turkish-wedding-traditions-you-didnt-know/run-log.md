@@ -8,3 +8,4 @@
 06:06 06 editor revise 4.14, 16 edits; 13 applied; skipped e09/e10 (Advisor 'confirms the current requirements' breaks the no-legal-confirmation rule; CTA stays in place) and e13 (symbolic and weddings-abroad links are live and in the plan); r2 written
 06:08 07b icp-panel-chair revise: weighted enquire 2.3 (trust 3.8, clarity 3.8); must-fix Hatay label (polygamy and living-together FAQs already fixed in r2); 13 exact edits p01-p13 (count dropped, Hatay label, salted coffee folk tale, homework endings varied, older relatives, scale and discretion, Turkish-English wedding line before secondary CTA, AUD brand wording); validate.py passes
 06:08 07 panel revise, weighted enquire 2.3; 13 edits applied in order; 08-final round 3 written
+06:09 09 cro complete: 4 tracked links (primary l180, secondary l212, magnet l214, closing l244) reviewed and recorded as is; no links, markers or copy changes; validate.py passes

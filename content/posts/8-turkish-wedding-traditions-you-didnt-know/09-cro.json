@@ -1,0 +1,69 @@
+{
+  "agent": "cro",
+  "task_id": "8-turkish-wedding-traditions-you-didnt-know",
+  "stage": "09",
+  "status": "complete",
+  "round": 1,
+  "inputs_used": [
+    "CLAUDE.md",
+    "content-system/README.md",
+    "content-system/schemas/09-cro.schema.json",
+    "content/posts/8-turkish-wedding-traditions-you-didnt-know/00-input.json",
+    "content/posts/8-turkish-wedding-traditions-you-didnt-know/01-brief.json",
+    "content/posts/8-turkish-wedding-traditions-you-didnt-know/07-panel.json",
+    "content/posts/8-turkish-wedding-traditions-you-didnt-know/07-icp/*.json (cta_reaction, unanswered_questions)",
+    "content/posts/8-turkish-wedding-traditions-you-didnt-know/08-final.md",
+    "content-system/seo/link-map.csv"
+  ],
+  "self_qa": {
+    "confidence": 0.85,
+    "checks": [
+      {"check": "Four tracked links in 08-final.md, each used once (primary, secondary, closing, magnet)", "pass": true, "note": "Lines 180 (primary), 212 (secondary), 214 (magnet), 244 (closing)."},
+      {"check": "/wonderland-concierge and /magazine exist in link-map.csv", "pass": true},
+      {"check": "UTMs: utm_source=blog, utm_medium=content, utm_campaign=8-turkish-wedding-traditions-you-didnt-know, correct utm_content", "pass": true},
+      {"check": "CTA text 6 words or fewer, no exclamation mark, no 'click here'", "pass": true, "note": "Anchor 'Wedded Concierge' (2 words); magnet anchor 6 words."},
+      {"check": "No links, CTA marker comments or copy changes added; 08-final.md not edited", "pass": true},
+      {"check": "No prices, fees, staff, transfers, room blocks, availability, phone lines or legal-paperwork claims added", "pass": true, "note": "Subtext quotes brand-facts lines already in the copy."},
+      {"check": "Brand terms, Australian English, no em dashes", "pass": true}
+    ]
+  },
+  "open_questions": [
+    {"to": "orchestrator", "question": "Panel brakes on the Concierge links (phone contact, commission or mark-up, a real Turkish wedding delivered, scale and discretion for large multi-day weddings) are not in brand-facts confirmed answers. Deferred; no copy change from this stage.", "blocking": false},
+    {"to": "orchestrator", "question": "The primary link sits at the end of the regional variation section, before the legal section (editor e09/e10 skipped). Placement after 'plan the programme around the steps both sides care about' matches where the panel's planning question peaks, so it is recorded as is.", "blocking": false}
+  ],
+  "assumptions": [
+    "The schema holds one primary and one secondary CTA, so the closing Concierge link (utm_content=closing) is recorded in tracking and rationale.",
+    "Subtext fields quote sentences already in the copy beside each link; nothing new is written."
+  ],
+  "verify_items": [],
+  "tools_used": ["Bash"],
+  "next_agent": ["distribution"],
+  "payload": {
+    "journey_stage": "dreaming",
+    "primary_cta": {
+      "text": "Wedded Concierge",
+      "subtext": "One Wedded Advisor is your single point of contact from start to finish, works in your time zone and quotes in AUD for Australian couples.",
+      "link": "https://weddedwonderland.com/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=8-turkish-wedding-traditions-you-didnt-know&utm_content=primary",
+      "placement": "Inline, last paragraph of 'How Turkish wedding traditions vary by region and family', after 'plan the programme around the steps both sides care about' (08-final.md line 180). Kept as is."
+    },
+    "secondary_cta": {
+      "text": "Wedded Concierge",
+      "subtext": "When you are ready to turn the programme into dates and places, Wedded Concierge is where that conversation starts.",
+      "link": "https://weddedwonderland.com/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=8-turkish-wedding-traditions-you-didnt-know&utm_content=secondary",
+      "placement": "Inline, 'Bringing Turkish traditions into your celebration', after the Turkish and English real wedding and planning guide links (line 212). Kept as is."
+    },
+    "lead_magnet": {
+      "name": "Wedded Wonderland magazine",
+      "link": "https://weddedwonderland.com/magazine?utm_source=blog&utm_medium=content&utm_campaign=8-turkish-wedding-traditions-you-didnt-know&utm_content=magnet",
+      "placement": "Own line closing 'Bringing Turkish traditions into your celebration', after the secondary CTA (line 214), for dreaming-stage readers not ready to enquire.",
+      "exists": true
+    },
+    "tracking": [
+      "https://weddedwonderland.com/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=8-turkish-wedding-traditions-you-didnt-know&utm_content=primary",
+      "https://weddedwonderland.com/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=8-turkish-wedding-traditions-you-didnt-know&utm_content=secondary",
+      "https://weddedwonderland.com/magazine?utm_source=blog&utm_medium=content&utm_campaign=8-turkish-wedding-traditions-you-didnt-know&utm_content=magnet",
+      "https://weddedwonderland.com/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=8-turkish-wedding-traditions-you-didnt-know&utm_content=closing"
+    ],
+    "rationale": "Dreaming-stage reader, so the invitations stay soft and arrive only after a planning question is raised: the primary after families keeping different versions, the secondary after the reader has the full programme and a real Turkish and English wedding, the magnet for those who want to keep reading, and the closing link (line 244, 'Planning a Turkish celebration abroad') after the brand-facts line on 'anywhere in the world' and the fee agreed in writing, which funding_parent and sceptic named as what made them a 'maybe'. planner_couple wanted a real Turkish wedding first; the Turkish and English wedding link sits directly before the secondary CTA. search_visitor and uhnw would not click a blog link; the magnet serves the former and no copy change can address the latter's scale and discretion questions from this stage. No placement changes, links or markers added."
+  }
+}
