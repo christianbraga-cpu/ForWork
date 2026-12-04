@@ -117,9 +117,7 @@ Kim Kardashian's custom-made Givenchy gown came from the same house that dressed
 
 ### Amal Clooney, Oscar de la Renta, 2014
 
-Amal Clooney wore Oscar de la Renta for her 2014 wedding to George Clooney. <!-- fact_110 --> [Harper's Bazaar reported in 2016](https://www.harpersbazaar.com.sg/fashion/the-most-expensive-wedding-dresses-of-all-time) that the whole wedding reportedly cost around £8 million, a total that included her US$380,000 Oscar de la Renta gown. <!-- fact_110 -->
-
-Here the gown is quoted in dollars inside a wedding total quoted in pounds, a clear example of a dress price that sits within the cost of the whole celebration.
+Amal Clooney wore Oscar de la Renta for her 2014 wedding to George Clooney. <!-- fact_110 --> [Harper's Bazaar reported in 2016](https://www.harpersbazaar.com.sg/fashion/the-most-expensive-wedding-dresses-of-all-time) that the whole wedding cost around £8 million, a total that included her US$380,000 Oscar de la Renta gown. <!-- fact_110 -->
 
 ### Victoria Swarovski, Michael Cinco, 2017
 
