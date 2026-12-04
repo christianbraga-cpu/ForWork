@@ -10,3 +10,4 @@
 06:08 07 panel revise, weighted enquire 2.3; 13 edits applied in order; 08-final round 3 written
 06:09 09 cro complete: 4 tracked links (primary l180, secondary l212, magnet l214, closing l244) reviewed and recorded as is; no links, markers or copy changes; validate.py passes
 06:09 10 distribution complete (fast): 3 pins (featured, henna-night, gelin-alma-davul-zurna), 8-slide carousel, 9 hashtags, newsletter; all visuals on hold (every slot 'needed'); facts from 08-final only; no prices, numbers, banned words or dashes; Türkiye; validate.py passes
+06:09 06 editor final blocking check on 08-final.md round 3: pass, avg 4.29, 0 blocking, 0 edits; 53 fact markers confirmed, scan clean, 4 takeaways, CTAs in order; 06-edit-final.json schema-valid; validate.py passes
