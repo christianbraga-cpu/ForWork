@@ -9,3 +9,4 @@
 06:08 07b icp-panel-chair revise: weighted enquire 2.3 (trust 3.8, clarity 3.8); must-fix Hatay label (polygamy and living-together FAQs already fixed in r2); 13 exact edits p01-p13 (count dropped, Hatay label, salted coffee folk tale, homework endings varied, older relatives, scale and discretion, Turkish-English wedding line before secondary CTA, AUD brand wording); validate.py passes
 06:08 07 panel revise, weighted enquire 2.3; 13 edits applied in order; 08-final round 3 written
 06:09 09 cro complete: 4 tracked links (primary l180, secondary l212, magnet l214, closing l244) reviewed and recorded as is; no links, markers or copy changes; validate.py passes
+06:09 10 distribution complete (fast): 3 pins (featured, henna-night, gelin-alma-davul-zurna), 8-slide carousel, 9 hashtags, newsletter; all visuals on hold (every slot 'needed'); facts from 08-final only; no prices, numbers, banned words or dashes; Türkiye; validate.py passes
