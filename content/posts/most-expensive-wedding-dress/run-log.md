@@ -5,3 +5,4 @@
 01:56 03 ed_b complete (7 dresses, 6 priced); merged; unsourced dresses left out of the list
 01:57 02 seo-researcher complete DataForSEO 3 cities; live page ranks AU #2-4 / US #4 (Labs); cannibal /the-most-expensive-celebrity-wedding-dresses-of-all-time live; GSC export missing
 01:58 02 seo-researcher complete; live page ranks AU #2 to #4 (Labs); 2017 celebrity dresses page overlaps (301 recommended)
+02:03 05 luxury-writer complete round 1, ~2,760 words; 13 dresses (8 priced)
