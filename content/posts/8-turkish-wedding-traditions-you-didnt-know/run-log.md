@@ -11,3 +11,5 @@
 06:09 09 cro complete: 4 tracked links (primary l180, secondary l212, magnet l214, closing l244) reviewed and recorded as is; no links, markers or copy changes; validate.py passes
 06:09 10 distribution complete (fast): 3 pins (featured, henna-night, gelin-alma-davul-zurna), 8-slide carousel, 9 hashtags, newsletter; all visuals on hold (every slot 'needed'); facts from 08-final only; no prices, numbers, banned words or dashes; Türkiye; validate.py passes
 06:09 06 editor final blocking check on 08-final.md round 3: pass, avg 4.29, 0 blocking, 0 edits; 53 fact markers confirmed, scan clean, 4 takeaways, CTAs in order; 06-edit-final.json schema-valid; validate.py passes
+06:20 11 package built (package-only, no browser): 11-body.md (130 fact markers stripped), 11-publish-package.json (Culture primary, FAQPage @id on /culture/8), booking-checklist.md, 12-cms-report.md; not uploaded; Draft only
+06:12 11 package built; final docx built; 13 run report written
