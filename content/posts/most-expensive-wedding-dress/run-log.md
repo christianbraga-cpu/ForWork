@@ -10,3 +10,4 @@
 02:15 07b panel revise, weighted enquiry 1.8 vs 3.8 (curiosity post, business details deferred); 9 edits applied, accepted after one round
 02:16 09 cro complete; 4 tracked links kept as placed
 02:17 06 final check pass_with_edits 4.71; 2 edits applied
+02:20 11 package built; 13 run report written
