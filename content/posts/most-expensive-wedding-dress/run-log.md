@@ -7,3 +7,4 @@
 01:58 02 seo-researcher complete; live page ranks AU #2 to #4 (Labs); 2017 celebrity dresses page overlaps (301 recommended)
 02:03 05 luxury-writer complete round 1, ~2,760 words; 13 dresses (8 priced)
 02:12 06 editor pass_with_edits 4.43; 20 edits applied (2 price wording fixes); 07 five readers complete (enquiry 1 to 2)
+02:15 07b panel revise, weighted enquiry 1.8 vs 3.8 (curiosity post, business details deferred); 9 edits applied, accepted after one round
