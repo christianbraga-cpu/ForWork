@@ -4,3 +4,6 @@
 23:23 03 planner-sme complete FAST batch de_b: 71 facts (45 copied from archive-2026-11, 26 new: Hamburg 12, deutschland.de 6, The Local 3, Brauchwiki 3, BR 1); 8 The Local/BR/Brauchwiki URLs confirmed live; 6 verify items; Hamburg/deutschland.de gaps recorded
 23:35 02 seo-researcher complete; FAST 3 cities; AU dropped from #2 to out of top 10; pillar /expert-advice/wedding-traditions 404; real weddings found (no German customs); 6 new FAQs
 23:39 05 luxury-writer complete round 1 rewrite; ~3,180 words; opens with Carlie and Markus plus Joseph's POV; 4 takeaways; civil ceremony one paragraph; FAQ replaced congratulate, who pays, how long (unsourced) with speeches, aisle, dress; standesamt image slot dropped; no VERIFY items
+23:42 06 editor complete round 1; avg 4.29 (min 4); pass_with_edits; 15 edits: opening line 'one language for the vows, another for the jokes' cut (not in Carlie and Markus feature), celebrant/timing/scissors/morning claims trimmed, Brauchwiki/The Local/BR linked at claims in 7 sections; 0 banned, 0 dashes; no blocking issues; next icp-reader
+23:42 06 editor pass_with_edits 4.29, 15 edits applied; r2 written
+23:43 06 editor pass_with_edits 4.29, 15 edits applied; r2 written
