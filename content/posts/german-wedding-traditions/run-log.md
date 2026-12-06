@@ -13,3 +13,5 @@
 23:46 10 distribution-lead complete; FAST; 3 pins (featured, polterabend, schleiertanz), 7-slide carousel, newsletter; all visuals ON HOLD (slots needed, licence unverified); 0 banned, 0 dashes; validate pass; next cms-publisher
 23:47 06 editor final blocking check (FAST) on 08-final r3; pass_with_edits 4.43; 0 blocking; 1 must-fix edit (opening research talk 'Their feature shows ... rather than German customs'); 0 banned, 0 dashes; all 8 instructions met; next luxury-writer
 23:47 06 final check pass_with_edits 4.43; 1 edit applied (opening research-talk line)
+23:50 11 package built (package-only, no browser): 11-body.md (119 fact markers stripped), 11-publish-package.json (Expert Advice primary, Culture secondary, byline to Joseph flagged, FAQPage @id on /expert-advice/german-wedding-traditions, replace-whole-body draft note), booking-checklist.md, 12-cms-report.md; not uploaded; Draft only
+23:50 11 package built; final docx built; 13 run report written
