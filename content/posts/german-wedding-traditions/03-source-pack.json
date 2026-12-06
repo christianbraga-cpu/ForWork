@@ -1,0 +1,1129 @@
+{
+  "agent": "planner-sme",
+  "task_id": "german-wedding-traditions",
+  "stage": "03",
+  "status": "complete",
+  "round": 2,
+  "inputs_used": [
+    "content/posts/german-wedding-traditions/00-input.json",
+    "content/posts/german-wedding-traditions/archive-2026-11/03-source-pack.json",
+    "CLAUDE.md",
+    "content-system/README.md",
+    "content-system/schemas/03-source-pack.schema.json",
+    "https://www.hamburg.com/residents/settle/customs-19768",
+    "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+    "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+    "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+    "https://www.br.de/br-fernsehen/sendungen/zwischen-spessart-und-karwendel/hochzeitslader-tradition-brauchtum-120.html",
+    "https://www.brauchwiki.de/polterabend/",
+    "https://www.brauchwiki.de/hochzeitslader/",
+    "https://www.brauchwiki.de/info/",
+    "https://www.brauchwiki.de/junggesellenabschied/",
+    "https://www.brauchwiki.de/brautausstattung/"
+  ],
+  "self_qa": {
+    "checks": [
+      {
+        "check": "Every fact has a source and date",
+        "pass": true
+      },
+      {
+        "check": "No prices; needs_signoff empty",
+        "pass": true
+      },
+      {
+        "check": "The Local, BR and Brauchwiki URLs confirmed live with exact article page",
+        "pass": true,
+        "note": "2 The Local, 1 BR, 5 Brauchwiki pages, all HTTP 200 on 2026-12-06"
+      },
+      {
+        "check": "Hamburg and deutschland.de used only for claims they state",
+        "pass": true,
+        "note": "fact_211 and fact_225 record what they do not cover"
+      },
+      {
+        "check": "No invented quotes, statistics or real weddings",
+        "pass": true
+      },
+      {
+        "check": "Every must-include covered or [[VERIFY]]",
+        "pass": true
+      }
+    ]
+  },
+  "open_questions": [
+    {
+      "to": "luxury-writer",
+      "question": "Often told (unsourced, write as 'often told' or drop): bread and salt; Hochzeitszeitung; Hochzeitssuppe; Baumstamm saegen being strongest in the south; any origin or timing for the Hochzeitsherz.",
+      "blocking": false
+    },
+    {
+      "to": "luxury-writer",
+      "question": "Coin in the shoe and right-hand rings are now sourced (fact_205 Hamburg; fact_124 The Local, re-read on page), so the November 'drop' advice no longer applies. fact_19 (search snippet) should not be cited.",
+      "blocking": false
+    },
+    {
+      "to": "luxury-writer",
+      "question": "Polterabend timing conflict: Hamburg says the day before; Brauchwiki says historically the day before, now a week or more earlier. Write both without statistics words.",
+      "blocking": false
+    },
+    {
+      "to": "luxury-writer",
+      "question": "Spalier is now sourced to Brauchwiki (fact_10, Hochzeitslader page re-read: guests stand in a Spalier outside church, meaning the couple must overcome the first 'obstacles' in marriage). Rice = wish for a fertile marriage (fact_245).",
+      "blocking": false
+    }
+  ],
+  "assumptions": [
+    "Brauchwiki treated as a regional heritage source (source_type editorial) because of its Bavarian Landesverein/University of Augsburg governance (fact_11).",
+    "Brauchwiki and BR are Bavarian, so Hochzeitslader details are stated as south-east Bavarian/Alpine, not national.",
+    "Practical planning tips in insider_details are advice built from the facts, not sourced claims.",
+    "Dec 2026 FAST MODE refresh, batch de_b: all November facts copied unchanged (ids, wording, sources, dates); new fields link_url, link_title, link_confirmed and use added only.",
+    "hamburg.com treated as source_type tourism_board (City of Hamburg official marketing portal); deutschland.de as editorial (published by Fazit Communication with the Federal Foreign Office).",
+    "Legal facts fact_100 to fact_110 kept for reference only; the article uses fact_107 (and fact_220) for one paragraph. Per 00-input, never say the Advisor handles legal paperwork or confirms requirements.",
+    "The Local pages are members articles but the text was readable on fetch; links are the exact article URLs."
+  ],
+  "verify_items": [
+    "[[VERIFY: Polterabend 'pre-Christian' origin: Brauchwiki and Hamburg's guide both say only 'probably' (fact_14, fact_201). Keep the hedge or drop.]]",
+    "[[VERIFY: no reputable source for bread and salt as a German wedding custom; 'often told' or drop. Drop the groom's grain.]]",
+    "[[VERIFY: Hochzeitszeitung (wedding newspaper) - no source found; 'often told' or drop]]",
+    "[[VERIFY: Hochzeitssuppe (wedding soup) - not sourced; drop or 'often told']]",
+    "[[VERIFY: Baumstamm saegen 'strongest in the south' - not sourced; Brauchwiki says only 'in some regions' (fact_243). Drop the regional claim.]]",
+    "[[VERIFY: Hochzeitsherz: no source gives its origin or time of day; state what it is only]]"
+  ],
+  "tools_used": [
+    "mcp__Apify__apify--web-fetch"
+  ],
+  "next_agent": [
+    "luxury-writer"
+  ],
+  "payload": {
+    "facts": [
+      {
+        "fact_id": "fact_01",
+        "claim": "At a Polterabend guests bring porcelain or stoneware (preferably) and smash it in front of the parental home of one partner or the couple's shared home, following the folk saying 'Scherben bringen Glück' (shards bring luck). Mirror shards, by contrast, are said to bring seven years of bad luck.",
+        "source": "https://www.brauchwiki.de/polterabend/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/polterabend/",
+        "link_title": "Brauchwiki, 'Polterabend'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_02",
+        "claim": "The engaged couple sweep up the broken shards together and throw them away.",
+        "source": "https://www.brauchwiki.de/polterabend/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/polterabend/",
+        "link_title": "Brauchwiki, 'Polterabend'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_03",
+        "claim": "The noise of the Polterabend is meant to drive away evil spirits and bring luck; in potters' usage 'Scherbe' originally meant any fired clay vessel, so the saying originally referred to full clay storage vessels (plentiful supplies) rather than broken pieces.",
+        "source": "https://www.brauchwiki.de/polterabend/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/polterabend/",
+        "link_title": "Brauchwiki, 'Polterabend'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_04",
+        "claim": "Historically the Polterabend was held the day before the church wedding; as the parties grew larger (from the 1950s, with 80 to 150 guests in the 1980s and 1990s) it moved to at least a week before the wedding and became a celebration in its own right. Invitations are traditionally not sent: word of mouth, and whoever comes is welcome.",
+        "source": "https://www.brauchwiki.de/polterabend/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/polterabend/",
+        "link_title": "Brauchwiki, 'Polterabend'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_05",
+        "claim": "The Polterabend is not celebrated everywhere: not every region has the tradition and not every couple holds one. 'Poltern' is imitative of a loud crashing noise (the same root as Poltergeist). Brauchwiki says other European countries such as Austria, Italy and Spain do not hold a separate Polterabend as Germany does.",
+        "source": "https://www.brauchwiki.de/polterabend/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "conflicts": "No source found for the old page's 'pre-Christian' origin claim; label 'often told' or drop. A Saxony wedding portal snippet (search summary only) says the custom goes back to the 16th century: unverified.",
+        "link_url": "https://www.brauchwiki.de/polterabend/",
+        "link_title": "Brauchwiki, 'Polterabend'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_06",
+        "claim": "The Hochzeitslader (also called Prograder, Progoder, Schmuser, Ehrvater or Hochzeitsbitter in different areas) historically went from guest to guest with a decorated rosewood staff to invite them, in the days before postal services.",
+        "source": "https://www.brauchwiki.de/hochzeitslader/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/hochzeitslader/",
+        "link_title": "Brauchwiki, 'Hochzeitslader'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_07",
+        "claim": "The Hochzeitslader's staff is decorated with silk or paper ribbons; Brauchwiki gives red = love, blue = fidelity, green = hope, white = virginity. He recites a rhymed invitation at each house and could spend several weeks inviting everyone because each household offered him a drink and a snack.",
+        "source": "https://www.brauchwiki.de/hochzeitslader/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "conflicts": "BR gives white = innocence and adds yellow = jealousy, pink and light blue = children. Minor variation; writer can say colours carry wishes for the marriage.",
+        "link_url": "https://www.brauchwiki.de/hochzeitslader/",
+        "link_title": "Brauchwiki, 'Hochzeitslader'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_08",
+        "claim": "Today door-to-door inviting by the Hochzeitslader is rarely practised (invitations are cards); the role is mostly on the day: forming the wedding procession, hosting, Gstanzl (humorous rhymed songs) about guests, games and organising.",
+        "source": "https://www.brauchwiki.de/hochzeitslader/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/hochzeitslader/",
+        "link_title": "Brauchwiki, 'Hochzeitslader'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_09",
+        "claim": "Bavarian public broadcaster BR: in the Rupertiwinkel and Chiemgau, cattle dealers once matched couples and carried the invitations, hence the name Hochzeitslader (also Schmuser, Progoder). The custom is still widespread across south-east Bavaria; couples now book him for the day and he usually helps with preparations; he no longer matchmakes. BR says the first are said to date from the early 17th century.",
+        "source": "https://www.br.de/br-fernsehen/sendungen/zwischen-spessart-und-karwendel/hochzeitslader-tradition-brauchtum-120.html",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.br.de/br-fernsehen/sendungen/zwischen-spessart-und-karwendel/hochzeitslader-tradition-brauchtum-120.html",
+        "link_title": "BR (Bayerischer Rundfunk), 'Liebe auf dem Land: Der Hochzeitslader', Zwischen Spessart und Karwendel, 30 April 2016",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_10",
+        "claim": "Brauchwiki describes guests forming a Spalier (guard of honour) outside the church after the ceremony, meaning the couple must overcome the first 'obstacles' of marriage, and the bride being 'kidnapped' (Brautverziehen) during the Bavarian celebration, with the groom completing a task to get her back.",
+        "source": "https://www.brauchwiki.de/hochzeitslader/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/hochzeitslader/",
+        "link_title": "Brauchwiki, 'Hochzeitslader'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_11",
+        "claim": "Brauchwiki is run by the Bayerischer Landesverein fuer Heimatpflege e.V. (Bavarian heritage association), founded in 2007 with the University of Augsburg's chair of European Ethnology/Folklore, under the patronage of the Bavarian State Ministry of Finance and Heritage, with an academic advisory board of folklore professors; user-submitted entries are checked by an editorial team. Basis for treating it as a regional heritage source.",
+        "source": "https://www.brauchwiki.de/info/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/info/",
+        "link_title": "Brauchwiki, 'Info'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_12",
+        "claim": "The Junggesellenabschied is a celebration that sends the groom-to-be off from bachelor life (literally 'farewell to bachelorhood'); bachelorette versions (Junggesellinnenabschied) for brides are now also common.",
+        "source": "https://www.brauchwiki.de/junggesellenabschied/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/junggesellenabschied/",
+        "link_title": "Brauchwiki, 'Junggesellenabschied'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_13",
+        "claim": "Typical Junggesellenabschied: the group wears matching printed T-shirts, visits several pubs, and the groom must sell assorted small items to passers-by over the evening; weekend trips to a city or holiday region are increasingly popular.",
+        "source": "https://www.brauchwiki.de/junggesellenabschied/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/junggesellenabschied/",
+        "link_title": "Brauchwiki, 'Junggesellenabschied'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_14",
+        "claim": "Brauchwiki's Junggesellenabschied page adds that glass must never be smashed at a Polterabend because it is a symbol of bad luck, and repeats that the couple sweep the shards together. The same page calls the Polterabend 'probably' pre-Christian (vermutlich vorchristlich), without citing evidence.",
+        "source": "https://www.brauchwiki.de/junggesellenabschied/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/junggesellenabschied/",
+        "link_title": "Brauchwiki, 'Junggesellenabschied'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_15",
+        "claim": "The bride paying for her wedding shoes with saved pennies (Pfennige) dates from when women ran the household budget: girls saved from school age for their trousseau, and paying in saved coins showed a thrifty, steady wife. Brauchwiki says few girls save cents for this today; those who were girls in the 1970s and 1980s often still kept a jar of coins for it.",
+        "source": "https://www.brauchwiki.de/brautausstattung/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/brautausstattung/",
+        "link_title": "Brauchwiki, 'Brautausstattung'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_16",
+        "claim": "Brautschuh auction: sometimes a bride's shoe is secretly taken during the reception and auctioned among guests by a guest acting as auctioneer; the money is put in the shoe as it is passed round, and the bride gets the shoe and money back for the household budget.",
+        "source": "https://www.brauchwiki.de/brautausstattung/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/brautausstattung/",
+        "link_title": "Brauchwiki, 'Brautausstattung'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_17",
+        "claim": "'Something old, something new, something borrowed, something blue' is widespread in Germany but came from the English-speaking world (Victorian era); the German version usually drops the coin in the shoe ('silver sixpence'), so it is called the '4 Dinge der Braut'.",
+        "source": "https://www.brauchwiki.de/brautausstattung/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/brautausstattung/",
+        "link_title": "Brauchwiki, 'Brautausstattung'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_18",
+        "claim": "The long white wedding dress only became generally accepted in Germany in the 1930s (spreading from the cities); in rural areas a black festive dress with a white veil was worn for church weddings into the early 20th century.",
+        "source": "https://www.brauchwiki.de/brautausstattung/",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/brautausstattung/",
+        "link_title": "Brauchwiki, 'Brautausstattung'",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_19",
+        "claim": "SEARCH-SUMMARY ONLY (not a page read): Google results snippet from Wikipedia 'Wedding ring' says that in Germany and Austria both partners wear engagement rings on the left hand and at the wedding a wedding ring is placed on the right hand. All other results were jewellers or forums (not usable).",
+        "source": "https://en.wikipedia.org/wiki/Wedding_ring (via DataForSEO SERP, Germany, en)",
+        "source_type": "other",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "conflicts": "Unverified from a reputable page; write as 'traditionally' or 'often told', and [[VERIFY]]."
+      },
+      {
+        "fact_id": "fact_20",
+        "claim": "SEARCH-SUMMARY ONLY: for bread and salt, the only results were vendor, DJ and venue blogs (several describe it as a Russian, Polish or Turkish custom); no reputable German source found within the budget. Groom carrying grain: no source found.",
+        "source": "DataForSEO SERP 'Brot und Salz Hochzeit Brauch Brautpaar' (Germany, de), 2026-11-01",
+        "source_type": "other",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "conflicts": "Old page claims bride carries bread and salt and groom carries grain: unsourced. Drop grain; bread and salt only as 'often told' or drop."
+      },
+      {
+        "fact_id": "fact_100",
+        "claim": "As at November 2026, Smartraveller says some countries ask you to prove you are not already married before you can marry there, each country decides what proof it accepts, and the most common documents are a Certificate of No Impediment to Marriage (CNI) and certificates from a registry of births, deaths and marriages. The Wedded Advisor confirms current requirements.",
+        "source": "https://www.smartraveller.gov.au/planning-trip/advice-your-planned-activities/getting-married-overseas",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_101",
+        "claim": "As at November 2026, Smartraveller says DFAT can issue a CNI in Australia, but some local authorities only accept CNIs issued in their own country; couples should ask the destination's embassy or consulate whether they need a CNI, whether it can be obtained in Australia, and whether it needs an authentication or apostille.",
+        "source": "https://www.smartraveller.gov.au/planning-trip/advice-your-planned-activities/getting-married-overseas",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_102",
+        "claim": "As at November 2026, Smartraveller says local authorities may also ask for divorce papers, the death certificate of a deceased spouse, and your original birth certificate and passport; Australian registries can issue a no-record statement, Single Status certificate or No Record Result certificate.",
+        "source": "https://www.smartraveller.gov.au/planning-trip/advice-your-planned-activities/getting-married-overseas",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_103",
+        "claim": "As at November 2026, Smartraveller says you cannot register an overseas marriage in Australia, but in most cases it is legally recognised if it was valid under the law of the country where it happened and would have been valid under Australian law; a foreign marriage certificate is usually accepted as proof of marriage but may not work as proof of a name change. Smartraveller suggests talking to a lawyer to confirm validity.",
+        "source": "https://www.smartraveller.gov.au/planning-trip/advice-your-planned-activities/getting-married-overseas",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_104",
+        "claim": "As at November 2026, Smartraveller's general marriage page says the destination may have more rules (for example a residency period) and that there may be different regional and national laws; it says DFAT cannot tell you what you will need and to contact the destination's embassy or consulate.",
+        "source": "https://www.smartraveller.gov.au/planning-trip/advice-your-planned-activities/getting-married-overseas",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_105",
+        "claim": "As at November 2026, Smartraveller's Germany page says Australians can travel to the Schengen area for short trips without a visa for up to 90 days in any 180-day period, and that the EES now registers fingerprints and a photo on arrival, which may cause border delays.",
+        "source": "https://www.smartraveller.gov.au/destinations/europe/germany",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_106",
+        "claim": "As at November 2026, Smartraveller lists consular help for Australians in Germany through the Australian Embassy in Berlin and the Consulate-General in Frankfurt, and points to the German Embassy in Canberra (australien.diplo.de) for entry questions.",
+        "source": "https://www.smartraveller.gov.au/destinations/europe/germany",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_107",
+        "claim": "As at November 2026, German Civil Code (BGB) section 1310(1) states that a marriage is concluded only by the couple declaring before the registrar (Standesbeamter) that they wish to marry each other. So in Germany the civil ceremony at the Standesamt is the legal marriage; a church or celebrant ceremony on its own does not create a marriage under this rule. The Wedded Advisor confirms current requirements.",
+        "source": "https://www.gesetze-im-internet.de/bgb/__1310.html",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "ONE short paragraph on the civil ceremony as a tradition; link /destinations/getting-married-in-germany per brief. Do not say the Advisor confirms requirements (00-input rule overrides the template line)."
+      },
+      {
+        "fact_id": "fact_108",
+        "claim": "As at November 2026, the City of Hannover's official service page says that foreign nationals marrying in Germany must in principle present a certificate of no impediment to marriage (Ehefaehigkeitszeugnis) from their home country, confirming no impediment exists under home-country law; the rule aims to stop a marriage being valid in Germany but not recognised in the home country.",
+        "source": "https://hannover.gov.de/buergerservice/dienstleistungen/befreiung-von-der-pflicht-zur-vorlage-eines-ehefaehigkeitszeugnisses-fuer-auslaendische-staatsangehoerige-beantragen-900000240-0.html",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_109",
+        "claim": "As at November 2026, the City of Hannover page says an exemption (Befreiung) from presenting that certificate can be applied for in individual cases, for example for nationals of states whose authorities do not issue such certificates; it is decided by the President of the Higher Regional Court (Oberlandesgericht) for the district where the marriage is registered, is applied for only through the Standesamt as part of registering the marriage, and is valid for six months (the marriage must take place within six months of the decision). A fee applies, also if refused or withdrawn. Processing time varies by case.",
+        "source": "https://hannover.gov.de/buergerservice/dienstleistungen/befreiung-von-der-pflicht-zur-vorlage-eines-ehefaehigkeitszeugnisses-fuer-auslaendische-staatsangehoerige-beantragen-900000240-0.html",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_110",
+        "claim": "As at November 2026, the City of Hannover page says the Standesamt is always the contact for questions and for the list of documents required (the page does not list them: 'please contact the responsible Standesamt'). Practical reading: the document list is set by the local Standesamt, so check with the Standesamt.",
+        "source": "https://hannover.gov.de/buergerservice/dienstleistungen/befreiung-von-der-pflicht-zur-vorlage-eines-ehefaehigkeitszeugnisses-fuer-auslaendische-staatsangehoerige-beantragen-900000240-0.html",
+        "source_type": "government",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "use": "kept for reference only; not needed (person cut CNI, Hannover and Smartraveller detail)"
+      },
+      {
+        "fact_id": "fact_111",
+        "claim": "The Local Germany (editorial, Tom Pugh, 25 June 2025) describes log sawing (Baumstamm saegen): the couple are given a long two-handled saw and must push and pull together to stop it jamming, and it is meant to represent the co-operation the couple will aim for in marriage.",
+        "source": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "link_title": "The Local Germany, 'Saws, spades and scissors: The quirky traditions to expect at a German wedding', Tom Pugh, 25 June 2025 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_112",
+        "claim": "The Local Germany (25 June 2025) says games featuring the bride and groom have a long tradition at German weddings and largely take the place of English-style speeches; it also names cutting a heart out of a sheet (Hochzeitsherz ausschneiden) as a well-established couple's task.",
+        "source": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "link_title": "The Local Germany, 'Saws, spades and scissors: The quirky traditions to expect at a German wedding', Tom Pugh, 25 June 2025 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_113",
+        "claim": "The Local Germany (25 June 2025) mentions in passing that brides are 'kidnapped in Bavaria' and that wreaths are woven in East Frisia; it gives no further detail on the bride kidnapping (no pub, no bill-paying detail).",
+        "source": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "conflicts": "Old page says the best man takes the bride on a bar crawl and the groom pays; The Local gives only the regional mention. Mechanics not sourced: label 'often told'.",
+        "link_url": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "link_title": "The Local Germany, 'Saws, spades and scissors: The quirky traditions to expect at a German wedding', Tom Pugh, 25 June 2025 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_114",
+        "claim": "The Local Germany (25 June 2025) reports nearly 350,000 marriages registered in Germany in 2024 and says marriage is in long-term decline there.",
+        "source": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "link_title": "The Local Germany, 'Saws, spades and scissors: The quirky traditions to expect at a German wedding', Tom Pugh, 25 June 2025 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)",
+        "use": "statistic: do not use (statistics words banned)"
+      },
+      {
+        "fact_id": "fact_115",
+        "claim": "The Local Germany (Emma Anderson, published 5 June 2019, updated 17 March 2022) says wedding traditions in Germany vary from region to region.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_116",
+        "claim": "The Local Germany (2019/2022) says Baumstamm saegen happens after the ceremony as the couple's first challenge together: one on each side of the saw, they cut a log in half, meant to show their strength as a couple; it says games are quite common at German weddings.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_117",
+        "claim": "The Local Germany (2019/2022) describes Brautentfuehrung (kidnapping the bride): close friends 'kidnap' the bride at some point after the ceremony and take her from bar to bar while the groom tries to find them, and may leave the bill for the groom; the wedding witness (Trauzeuge/Trauzeugin) may help with the kidnapping.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "conflicts": "Source says 'close friends' and the witness may help; old page says 'best man'. Use 'close friends or the witness'. 'Increasingly widespread in villages' not sourced: drop.",
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_118",
+        "claim": "The Local Germany (2019/2022) describes the Schleiertanz (veil dance): the couple dance under the bride's veil; when the music ends, single women try to tear off pieces, and whoever gets the biggest piece is said to be next to marry. A variation: guests throw money into the veil while the couple dance, buying a dance with one of the newlyweds.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "conflicts": "Midnight timing is NOT stated for the veil dance (the same article says midnight is when Germans often cut the cake). Do not say the veil dance is at midnight.",
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_119",
+        "claim": "The Local Germany (2019/2022) says Germans may also throw the bride's bouquet to single women during the party (Brautstrauss).",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_120",
+        "claim": "The Local Germany (2019/2022) says midnight is often when Germans cut the wedding cake, and it is said that whoever has their hand on top while slicing 'wears the pants' in the relationship.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_121",
+        "claim": "The Local Germany (2019/2022) says that after the ceremony guests often drive to the party venue with decorated car antennas, honking their horns.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_122",
+        "claim": "CROSS-BATCH (batch A may hold its own source): The Local Germany (2019/2022) says Polterabend literally means 'eve of making a racket', is usually the night before the wedding, involves smashing porcelain for good luck, spreads by word of mouth, and the couple clean up together afterwards; it says German weddings tend to be smaller, around 100 people or less.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_123",
+        "claim": "CROSS-BATCH: The Local Germany (2019/2022) says Junggesellenabschied literally means 'bachelor's farewell' and the bride- or groom-to-be may sell things like shots to strangers from a small tray.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_124",
+        "claim": "CROSS-BATCH: The Local Germany (2019/2022) says both partners wear wedding rings on the right hand in Germany; an engagement ring, if any, is generally worn on the left hand and then switched to the right after the ceremony or no longer worn.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)",
+        "conflicts": "Confirmed on page 2026-12-06: both partners wear wedding rings on the right hand; engagement ring (if any) worn by the woman on the left, then switched to the right or no longer worn. This supersedes the search-snippet fact_19."
+      },
+      {
+        "fact_id": "fact_125",
+        "claim": "The Local Germany (2019/2022) says Germans tend to have one trusted wedding witness each (Trauzeuge/Trauzeugin), who can be any gender, rather than a large bridal party.",
+        "source": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-11-01",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20190605/10-things-you-need-to-know-before-attending-a-german-wedding",
+        "link_title": "The Local Germany, '10 things you need to know about German weddings', Emma Anderson, 5 June 2019, updated 17 March 2022 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200, claim re-read on page)"
+      },
+      {
+        "fact_id": "fact_200",
+        "claim": "Hamburg's official guide says Germany has regional peculiarities as well as influences from abroad, that many German couples follow some of the listed traditions, and that some customs have gone out of fashion.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_201",
+        "claim": "Hamburg's guide: Polterabend (polter night) customs probably stem from pre-Christian times; the day before the wedding, friends and family smash stoneware and porcelain, never glassware, to chase away evil spirits, and the betrothed traditionally sweep up the shards.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "conflicts": "Timing: Hamburg says 'the day before the wedding'; Brauchwiki (fact_04) says it was historically the day before but is now held at least a week before. Write 'traditionally the eve of the wedding, now often earlier' only with 'often' removed per banned words: 'historically the night before; Brauchwiki notes it now tends to move a week or more earlier' -> writer to phrase without statistics words. Origin stays 'probably' (two sources both hedge)."
+      },
+      {
+        "fact_id": "fact_202",
+        "claim": "Hamburg's guide: in North Germany, polter night ends at midnight with the burning of the groom's trousers or the bride's bra to symbolise the end of bachelorhood; the ashes are buried next to a bottle of schnapps that is dug up a year later for a communal drink.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_203",
+        "claim": "Hamburg's guide: abducting the bride (Brautentfuehrung) used to be a widespread German tradition; the best man took the bride on a pub crawl leaving hints for the groom, and the groom 'freed' her by paying the bill. Today it is more common in villages.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_204",
+        "claim": "Hamburg's guide (Dress): following a practice that became popular in the late 19th century, many German brides today wear a white dress and veil; grooms wear a formal suit in a neutral colour with tie, cufflinks and handkerchief matching the bride's dress; the partner seeing the dress before the ceremony is said to bring misfortune.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "conflicts": "Brauchwiki (fact_18) says the long white dress spread from the urban upper middle class at the end of the 19th century but was only generally accepted in the 1930s. Compatible if written as 'spread from the late 19th century and became the norm in the 1930s'."
+      },
+      {
+        "fact_id": "fact_205",
+        "claim": "Hamburg's guide (Shoes): to prove she is a responsible spender, the bride pays for her bridal shoes in cent coins; one coin can be saved and put in her left shoe at the wedding to ensure wealth for the couple.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "conflicts": "Resolves the November VERIFY on a coin in the shoe: now sourced to Hamburg's official guide. Brauchwiki (fact_17) says the German 'four things' rhyme usually leaves out the coin, so phrase as 'some brides'."
+      },
+      {
+        "fact_id": "fact_206",
+        "claim": "Hamburg's guide (Shoes): during the festivities one of the bride's shoes is symbolically auctioned; guests put their bids inside the shoe, the groom makes the winning bid and returns the shoe and its contents to the bride.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "conflicts": "Brauchwiki (fact_16): the shoe is secretly taken, a guest auctions it and the bride gets the shoe and money back for her household purse; Brauchwiki does not say the groom makes the winning bid. Present both as variants."
+      },
+      {
+        "fact_id": "fact_207",
+        "claim": "Hamburg's guide: it is said to bring bad luck if the couple sleep in the same bed the night before the wedding; one of them traditionally stays with their parents.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_208",
+        "claim": "Hamburg's guide: a German bride traditionally carries a hand-tied bouquet given to her by her partner at the ceremony; after the ceremony unmarried women gather behind her and she throws it over her back; whoever catches it is said to be next to marry.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_209",
+        "claim": "Hamburg's guide (Veil dance): traditionally the bride wears her veil until midnight, followed by the veil dance; female guests hold the veil or a cloth over the dancing couple and try to tear off a piece; whoever tears off the largest piece is said to be the next bride.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_210",
+        "claim": "Hamburg's guide: after the festivities the groom traditionally carries the bride across the threshold of their home or hotel suite, a custom dating back to the belief that evil spirits lurked in the door frame.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_211",
+        "claim": "Hamburg's guide does NOT cover the Junggesellenabschied, Hochzeitslader, rings, Baumstamm saegen, Hochzeitsherz, cake or guest gifts (page read in full 2026-12-06). Do not cite it for these.",
+        "source": "https://www.hamburg.com/residents/settle/customs-19768",
+        "source_type": "tourism_board",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.hamburg.com/residents/settle/customs-19768",
+        "link_title": "hamburg.com (City of Hamburg official portal, residents section), 'Wedding Customs', modified 21 June 2024",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_220",
+        "claim": "deutschland.de: in Germany a marriage is only legally valid after a civil wedding ceremony; couples can also add a church ceremony.",
+        "source": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "link_title": "deutschland.de (published by Fazit Communication with the German Federal Foreign Office), 'Weddings in Germany', Christina Rath, 24 March 2021",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "conflicts": "Agrees with BGB s1310 (fact_107)."
+      },
+      {
+        "fact_id": "fact_221",
+        "claim": "deutschland.de: bridal fashion is timeless and usually classically white, but more brides want to marry in colour; the groom wears a wedding suit in muted colours with accessories chosen to match the bride.",
+        "source": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "link_title": "deutschland.de (published by Fazit Communication with the German Federal Foreign Office), 'Weddings in Germany', Christina Rath, 24 March 2021",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_222",
+        "claim": "deutschland.de: because many couples in Germany already live together before marrying, gifts of money are now more likely to be on the wish list than china or bed linen; newlyweds use cash gifts towards the celebration or the honeymoon.",
+        "source": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "link_title": "deutschland.de (published by Fazit Communication with the German Federal Foreign Office), 'Weddings in Germany', Christina Rath, 24 March 2021",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_223",
+        "claim": "deutschland.de: traditionally the father walks the bride down the aisle; popular customs during the festivities include the couple opening the dance floor with the first dance, cutting the wedding cake at midnight and the bride throwing the bouquet (the catcher is said to be next to marry); at the end of the day the groom carries the bride over the threshold.",
+        "source": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "link_title": "deutschland.de (published by Fazit Communication with the German Federal Foreign Office), 'Weddings in Germany', Christina Rath, 24 March 2021",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_224",
+        "claim": "deutschland.de: a typical wedding can range from a traditional day with a carriage ride, rose petals and a reception to unconventional celebrations; most couples marry between May and September and many choose special dates.",
+        "source": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "link_title": "deutschland.de (published by Fazit Communication with the German Federal Foreign Office), 'Weddings in Germany', Christina Rath, 24 March 2021",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "use": "'most couples' is a statistics word: paraphrase as 'the warm months, May to September' or skip."
+      },
+      {
+        "fact_id": "fact_225",
+        "claim": "deutschland.de does NOT mention Polterabend, JGA, Hochzeitslader, Brautschuh coins, rings, Baumstamm saegen, Brautentfuehrung, Schleiertanz, Hochzeitsherz or regional differences (page read in full 2026-12-06). Its statistics (407,000 marriages in 2017, average ages, 88,000 church weddings in 2016) are dated and statistics words are banned: do not use.",
+        "source": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.deutschland.de/en/topic/life/getting-married-in-germany-wedding-traditions-and-rituals",
+        "link_title": "deutschland.de (published by Fazit Communication with the German Federal Foreign Office), 'Weddings in Germany', Christina Rath, 24 March 2021",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_240",
+        "claim": "The Local Germany (Tom Pugh, 25 June 2025) describes Hochzeitsherz ausschneiden: a well-established game in which the bride and groom cut a heart out of a blanket or bedsheet; the author says these couple games serve much the same purpose as speeches elsewhere, letting friends tease the couple and the couple show they don't take themselves too seriously.",
+        "source": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "link_title": "The Local Germany, 'Saws, spades and scissors: The quirky traditions to expect at a German wedding', Tom Pugh, 25 June 2025 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "conflicts": "No source gives an origin or an exact time of day for the Hochzeitsherz; say only 'at the reception' if the writer needs a when, or omit."
+      },
+      {
+        "fact_id": "fact_241",
+        "claim": "The Local Germany (25 June 2025): Baumstamm saegen uses a long two-handled saw; it is intended to represent the co-operation the couple will strive for, as they must push and pull together to stop the saw jamming. It also notes there is no real equivalent of wedding speeches in Germany; games take their place.",
+        "source": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "link_title": "The Local Germany, 'Saws, spades and scissors: The quirky traditions to expect at a German wedding', Tom Pugh, 25 June 2025 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_242",
+        "claim": "The Local Germany (25 June 2025) lists regional customs in passing: underwear is burned in Muenster, wreaths are woven in East Frisia, and brides are kidnapped in Bavaria.",
+        "source": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.thelocal.de/20250625/saws-spades-and-scissors-the-quirky-traditions-to-expect-at-a-german-wedding",
+        "link_title": "The Local Germany, 'Saws, spades and scissors: The quirky traditions to expect at a German wedding', Tom Pugh, 25 June 2025 (members article; text readable)",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "conflicts": "Passing mentions only, no detail; Hamburg (fact_202) places underwear burning in North Germany. Use only as a one-line regional note."
+      },
+      {
+        "fact_id": "fact_243",
+        "claim": "Brauchwiki (Junggesellenabschied page, section on other customs): in some regions the couple saw a log on a sawhorse after the ceremony with a two-man crosscut saw that only works if they pull alternately; it stands for equal, shared work in marriage and the balance of talking and listening.",
+        "source": "https://www.brauchwiki.de/junggesellenabschied/",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/junggesellenabschied/",
+        "link_title": "Brauchwiki, 'Junggesellenabschied'",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_244",
+        "claim": "Brauchwiki (Junggesellenabschied page): the Schleiertanz is an old custom held in principle at midnight; the veil is taken during the dance and torn into pieces given to bridesmaids and female guests so they share in the couple's blessing. A variant: guests throw money into the veil held over the couple to cut in for a dance, raising money for the couple.",
+        "source": "https://www.brauchwiki.de/junggesellenabschied/",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/junggesellenabschied/",
+        "link_title": "Brauchwiki, 'Junggesellenabschied'",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_245",
+        "claim": "Brauchwiki (Junggesellenabschied page): Brautentfuehrung is carried out by good friends who take the bride from pub to pub while the groom or the Brautfuehrer pays the bill each time; today it is handled more leniently, with hints left and the release tied to a task for the groom. Rice thrown as the couple leave church stands for a wish for a fertile marriage.",
+        "source": "https://www.brauchwiki.de/junggesellenabschied/",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.brauchwiki.de/junggesellenabschied/",
+        "link_title": "Brauchwiki, 'Junggesellenabschied'",
+        "link_confirmed": "2026-12-06 (HTTP 200)"
+      },
+      {
+        "fact_id": "fact_246",
+        "claim": "BR (30 April 2016): a good Hochzeitslader is still known for wit in Gstanzl and rhymes; besides organising, he lines up the wedding procession, gathers people for the wedding photo and hosts the celebration. BR gives ribbon colours as red = love, white = innocence, green = hope, blue = fidelity, yellow = jealousy, pink and light blue = children ('everything one wishes a bride').",
+        "source": "https://www.br.de/br-fernsehen/sendungen/zwischen-spessart-und-karwendel/hochzeitslader-tradition-brauchtum-120.html",
+        "source_type": "editorial",
+        "checked": "2026-12-06",
+        "is_price": false,
+        "link_url": "https://www.br.de/br-fernsehen/sendungen/zwischen-spessart-und-karwendel/hochzeitslader-tradition-brauchtum-120.html",
+        "link_title": "BR (Bayerischer Rundfunk), 'Liebe auf dem Land: Der Hochzeitslader', Zwischen Spessart und Karwendel, 30 April 2016",
+        "link_confirmed": "2026-12-06 (HTTP 200)",
+        "conflicts": "Brauchwiki (fact_07) gives four colours (red, blue, green, white); BR adds yellow and pink/light blue. Both are editorial; write 'ribbons in colours for love, fidelity and hope'."
+      }
+    ],
+    "insider_details": [
+      {
+        "detail": "Treat German customs as a menu, not a checklist: Hamburg's own guide says couples pick some traditions and some have gone out of fashion, and practice differs by region, so choose the two or three that suit your guests.",
+        "fact_ids": [
+          "fact_200",
+          "fact_05",
+          "fact_115"
+        ]
+      },
+      {
+        "detail": "A Polterabend travels well to a destination wedding as a welcome party a few days out rather than the night before: Brauchwiki notes it has already moved earlier at home. Supply porcelain or stoneware, never glass, and leave time for the couple to sweep up together.",
+        "fact_ids": [
+          "fact_04",
+          "fact_201",
+          "fact_14",
+          "fact_02"
+        ]
+      },
+      {
+        "detail": "The Hochzeitslader belongs to south-east Bavaria; outside that region he does not travel, so for a wedding elsewhere give his job (procession, photo call, hosting) to an MC rather than borrowing the title.",
+        "fact_ids": [
+          "fact_09",
+          "fact_246"
+        ]
+      },
+      {
+        "detail": "Log sawing and the Hochzeitsherz both need props on site: a log on trestles and a two-handled saw outside the ceremony, and a sheet and scissors at the reception. Ask the venue before you plan them.",
+        "fact_ids": [
+          "fact_241",
+          "fact_243",
+          "fact_240"
+        ]
+      },
+      {
+        "detail": "Midnight carries two customs, the cake cut and the veil dance, so if your venue has an earlier music curfew, move both forward and tell guests.",
+        "fact_ids": [
+          "fact_120",
+          "fact_223",
+          "fact_209",
+          "fact_244"
+        ]
+      },
+      {
+        "detail": "The shoe coins are about thrift: saved coins showed a bride could manage the household money, so the custom works best as a story in the program or a coin in the left shoe, not a shopping ritual.",
+        "fact_ids": [
+          "fact_15",
+          "fact_205"
+        ]
+      }
+    ],
+    "quotes": [],
+    "real_weddings": [],
+    "verify_items": [
+      "[[VERIFY: Polterabend 'pre-Christian' origin: Brauchwiki and Hamburg's guide both say only 'probably' (fact_14, fact_201). Keep the hedge or drop.]]",
+      "[[VERIFY: no reputable source for bread and salt as a German wedding custom; 'often told' or drop. Drop the groom's grain.]]",
+      "[[VERIFY: Hochzeitszeitung (wedding newspaper) - no source found; 'often told' or drop]]",
+      "[[VERIFY: Hochzeitssuppe (wedding soup) - not sourced; drop or 'often told']]",
+      "[[VERIFY: Baumstamm saegen 'strongest in the south' - not sourced; Brauchwiki says only 'in some regions' (fact_243). Drop the regional claim.]]",
+      "[[VERIFY: Hochzeitsherz: no source gives its origin or time of day; state what it is only]]"
+    ],
+    "needs_signoff": [],
+    "must_include_coverage": [
+      {
+        "item": "Batch A: Polterabend (what, when, crockery not glass, sweeping, word meaning, origin)",
+        "covered_by": [
+          "fact_01",
+          "fact_02",
+          "fact_03",
+          "fact_04",
+          "fact_05",
+          "fact_14"
+        ]
+      },
+      {
+        "item": "Batch A: Junggesellenabschied (literal meaning, activities)",
+        "covered_by": [
+          "fact_12",
+          "fact_13"
+        ]
+      },
+      {
+        "item": "Batch A: Hochzeitslader (name, door-to-door rhymed invitation, ribbons/staff, regional today)",
+        "covered_by": [
+          "fact_06",
+          "fact_07",
+          "fact_08",
+          "fact_09"
+        ]
+      },
+      {
+        "item": "Batch A: Brautschuh coins (saving, meaning, auction)",
+        "covered_by": [
+          "fact_15",
+          "fact_16"
+        ]
+      },
+      {
+        "item": "Batch A: Coin in the shoe on the day",
+        "covered_by": [
+          "fact_17",
+          "[[VERIFY: no German source for a coin in the bride's shoe; Brauchwiki says the German version usually drops it. Drop or say 'some brides add'.]]"
+        ]
+      },
+      {
+        "item": "Batch A: Bread, salt and grain",
+        "covered_by": [
+          "fact_20",
+          "[[VERIFY: no reputable source for bread and salt as a German wedding custom; label 'often told' or drop. Drop grain.]]"
+        ]
+      },
+      {
+        "item": "Batch A: Rings worn on the right hand",
+        "covered_by": [
+          "fact_19",
+          "[[VERIFY: right-hand wedding ring in Germany sourced only from a search snippet of Wikipedia; confirm from a reputable page or phrase as 'traditionally worn'.]]"
+        ]
+      },
+      {
+        "item": "Regional variation only where sourced",
+        "covered_by": [
+          "fact_05",
+          "fact_09"
+        ]
+      },
+      {
+        "item": "Before / on the day / after timeline grouping (batch A items)",
+        "covered_by": [
+          "fact_04",
+          "fact_12",
+          "fact_06",
+          "fact_08",
+          "fact_16"
+        ]
+      },
+      {
+        "item": "A Standesamt section: civil ceremony is the legal marriage in Germany, what an Australian couple should check, sourced to Smartraveller, German government or German mission pages only",
+        "covered_by": [
+          "fact_107",
+          "fact_108",
+          "fact_109",
+          "fact_110",
+          "fact_100",
+          "fact_101",
+          "fact_102",
+          "fact_103",
+          "fact_104",
+          "fact_105",
+          "fact_106",
+          "[[VERIFY: Notice periods, document list (birth certificate, passport, translations, apostilles), whether an Australian CNI is needed or accepted, and how long registration takes - set by the local Standesamt; no German-mission or Australian Embassy Berlin page reachable (australien.diplo.de marriage URL 404, germany.embassy.gov.au 500). Write 'check with the Standesamt'.]]",
+          "[[VERIFY: Civil and celebration held on separate days (old page: 'weeks or months before') - no official source found; write 'many couples hold them on different days' only if sourced, otherwise 'check with the Standesamt']]"
+        ]
+      },
+      {
+        "item": "10 to 12 German traditions with sourced meaning or origin (batch B share)",
+        "covered_by": [
+          "fact_111",
+          "fact_116",
+          "fact_117",
+          "fact_118",
+          "fact_119",
+          "fact_112",
+          "fact_120",
+          "[[VERIFY: Spalier (guests forming an honour guard or obstacle as the couple leave the ceremony) - no source found in the 15 min budget; write as 'often told' or drop]]",
+          "[[VERIFY: Hochzeitszeitung (wedding newspaper made by friends and family, sold or handed out at the reception) - no source found; write as 'often told' or drop, and do not say it is 'one of the most common']]",
+          "[[VERIFY: Hochzeitssuppe (wedding soup) - not sourced; drop or 'often told']]"
+        ]
+      },
+      {
+        "item": "'Before, on the day, after' structure",
+        "covered_by": [
+          "fact_122",
+          "fact_116",
+          "fact_117",
+          "fact_118",
+          "fact_120",
+          "fact_121"
+        ]
+      },
+      {
+        "item": "Regional variation only where a source states it",
+        "covered_by": [
+          "fact_115",
+          "fact_113",
+          "[[VERIFY: Baumstamm saegen 'strongest in the south' - not sourced; drop the regional claim]]"
+        ]
+      },
+      {
+        "item": "Short FAQ answered only with sourced facts",
+        "covered_by": [
+          "fact_107",
+          "fact_103",
+          "fact_124",
+          "fact_118",
+          "fact_116"
+        ]
+      },
+      {
+        "item": "Secondary Wedded Advisor CTA after the Standesamt section; Advisor claims only from brand-facts.md",
+        "covered_by": [
+          "content-system/brand/brand-facts.md (one Wedded Advisor, start to finish; confirms inclusions in writing)"
+        ]
+      },
+      {
+        "item": "Dec 2026 refresh: each custom opens with what it is, when it happens and what it means (Polterabend, JGA, Hochzeitslader, Brautschuh coins, rings, Baumstamm saegen, Brautentfuehrung, Schleiertanz, Hochzeitsherz, cake, regional differences, guest gifts, dress)",
+        "covered_by": [
+          "fact_01",
+          "fact_03",
+          "fact_201",
+          "fact_12",
+          "fact_123",
+          "fact_06",
+          "fact_09",
+          "fact_246",
+          "fact_15",
+          "fact_205",
+          "fact_206",
+          "fact_124",
+          "fact_116",
+          "fact_241",
+          "fact_243",
+          "fact_117",
+          "fact_203",
+          "fact_245",
+          "fact_118",
+          "fact_209",
+          "fact_244",
+          "fact_240",
+          "fact_120",
+          "fact_223",
+          "fact_200",
+          "fact_202",
+          "fact_242",
+          "fact_222",
+          "fact_18",
+          "fact_204",
+          "fact_221",
+          "[[VERIFY: Hochzeitsherz: no source gives its origin or time of day; state what it is only]]"
+        ]
+      },
+      {
+        "item": "Dec 2026 refresh: ONE short civil ceremony paragraph",
+        "covered_by": [
+          "fact_107",
+          "fact_220"
+        ]
+      },
+      {
+        "item": "Dec 2026 refresh: link The Local, BR and Brauchwiki at the claim",
+        "covered_by": [
+          "fact_111-125, fact_240-242 (The Local, link_url confirmed)",
+          "fact_09, fact_246 (BR, link_url confirmed)",
+          "fact_01-18, fact_243-245 (Brauchwiki, link_url confirmed)"
+        ]
+      }
+    ]
+  }
+}
