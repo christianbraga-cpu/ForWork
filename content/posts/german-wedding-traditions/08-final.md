@@ -14,7 +14,7 @@ round: 3
 
 <!-- IMAGE SLOT featured: Live page hero (Brautentführung) is of unknown source; keep only if a licence and credit can be traced. Otherwise a real licensed photo, landscape 3:2, min 2000 px: a couple sawing a log together on a sawhorse after the ceremony, guests watching, daylight, town recorded. Never AI. -->
 
-When [Carlie and Markus married in Germany](/a-cross-cultural-destination-wedding-in-germany), Markus's home country, the priest brought both English and German into their Catholic ceremony, and their guests came from Germany and the United States. Their feature shows two languages in one ceremony rather than German customs, so which customs to bring is the question this guide takes up for any family that spans two countries.
+When [Carlie and Markus married in Germany](/a-cross-cultural-destination-wedding-in-germany), Markus's home country, the priest brought both English and German into their Catholic ceremony, and their guests came from Germany and the United States. Two languages shared one ceremony, and any family that spans two countries faces the same choice of which German customs to bring.
 
 My view is plain. Some German wedding traditions travel well to a destination wedding: the Polterabend as a welcome party, sawing the log after the ceremony, the veil dance, the shoe auction and rings on the right hand. Others belong at home. The Hochzeitslader is a figure of south-east Bavaria, the bar-to-bar bride kidnapping needs a town that knows the game, and the Junggesellenabschied happens before anyone boards a plane. <!-- fact_09 --> The customs I would keep are the ones that put the couple to work together in front of their guests, because games for the couple have a long tradition at German weddings. <!-- fact_112 -->
 
