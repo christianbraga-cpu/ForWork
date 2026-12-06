@@ -7,3 +7,13 @@
 - Changes: experience-led opening with a point of view; H2 "Filipino Wedding Superstitions" (sukob plus each belief); who pays in sponsors and an FAQ; region and faith H2 renamed for modern and civil ceremonies; Australian legal and Smartraveller sections cut to one paragraph linking /destination-weddings/getting-married-in-philippines; unique FAQs; outside sources at the claim.
 - Defaults: opening from real material only (our Tuscany Filipino real wedding, first-hand lines in the live page); JOSEPH-EXPERIENCE for Joseph to add or confirm a personal line. New .gov.ph domains logged as DOMAINS-ADD.
 - Stage 1: strategist and researcher started in parallel.
+
+## Stage 0 (strategist, done)
+- Live URL 200, og:url matches. Primary category Expert Advice (second: Culture). Current byline Ayrton Christian Braga; author meta "Christian Baga" (AUTHOR-META). 2,753 words. Not in the top 10 in any of the four markets.
+- Old /15-filipino... URL redirects to the live URL (code not captured).
+- SEO title "Filipino Wedding Traditions, Superstitions and Who Pays" (55). Meta 144.
+- AU volumes: keyword 260, sukob 90, civil 20, superstitions 10, who pays in the Philippines 10.
+- Outline: superstitions second (protects its ranking); sponsors with an H3 on how families split costs; "Modern, civil and non-religious Filipino weddings"; one short legal paragraph in a weddings-abroad section; 6 FAQs.
+- Broken link: /expert-advice/wedding-traditions is 404 (remove). RETRO-LINK: /expert-advice/what-happens-in-a-wedding-ceremony links the old URL.
+- Zoho WC3-T1594 (do not publish; Review for JJ). WC3-T500 /trending/filipino-wedding would cannibalise: recommend closing.
+- Byline: Joseph assumed to be Joseph Joshua Ngushual (JOSEPH-CONFIRM).

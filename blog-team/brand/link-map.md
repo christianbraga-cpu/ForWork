@@ -686,3 +686,18 @@ Note (26 Nov 2026, orchestrator Firecrawl): /planning/how-to-write-wedding-vows 
 | `/venue/bennys` | Bennys (venue profile) | (venue profile; read live 27 Nov 2026) |
 | `/venue/woodburn-homestead` | Woodburn Homestead (venue profile) | (venue profile; read live 27 Nov 2026) |
 | `/venue/amarti` | Amarti (venue profile) | (venue profile; read live 27 Nov 2026) |
+
+## Filipino wedding traditions (Apify web-fetch and DataForSEO, 6 Dec 2026; Firecrawl out of credits)
+
+| URL | Page | Owns | Status |
+|---|---|---|---|
+| `/expert-advice/filipino-wedding-traditions` | Filipino Wedding Traditions (refresh, Zoho WC3-T1594) | filipino wedding traditions, filipino wedding superstitions, sukob, who pays for a filipino wedding | LIVE 200, og:url unchanged; old `/15-filipino-wedding-traditions-you-wont-believe` redirects here (final 200, code not captured): link the new URL |
+| `/destination-weddings/getting-married-in-philippines` | How to Get Married in the Philippines as a Foreigner | getting married in the philippines | LIVE 200, og:url unchanged |
+| `/this-filipino-couple-had-a-cozy-fall-theme-destination-wedding-in-tuscany-italy` | Andy and Erika, La Foce, Tuscany (Filipino real wedding) | (none) | LIVE 200, og:url unchanged |
+| `/expert-advice/who-pays-for-the-wedding` | Who Pays for the Wedding? Traditional and Modern Splits | who pays for the wedding (never an exact-match anchor from the Filipino page) | LIVE 200, og:url unchanged |
+| `/expert-advice/what-happens-in-a-wedding-ceremony` | What a Wedding Ceremony Is and the Order of Events | what happens in a wedding ceremony | LIVE 200, og:url unchanged; still links the old Filipino URL (retro-link fix) |
+| `/expert-advice/palestinian-wedding-traditions` | Palestinian Wedding Traditions | palestinian wedding traditions | LIVE 200, og:url unchanged |
+| `/cultural-wedding-traditions-around-the-world` | 8 Meaningful Cultural Wedding Traditions Around the World (old, Uncategorized) | cultural wedding traditions | LIVE 200, og:url unchanged; weak page, link only if needed |
+| `/wedding-traditions-those-to-keep-and-those-to-toss-away-like-a-bouquet` | Wedding Traditions, Those to Keep and Those to Toss Away (old) | (none) | LIVE 200; old, link only if refreshed |
+| `/expert-advice/wedding-traditions` | (none) | (none) | **404** on 6 Dec 2026; do not link. Linked from the live Filipino page (twice) and the Greek traditions page |
+| `/trending/filipino-wedding` | What Happens at a Filipino Wedding? | filipino wedding | PLANNED (Zoho WC3-T500, To-Do; audit says drop): do not link; cannibalisation risk |
