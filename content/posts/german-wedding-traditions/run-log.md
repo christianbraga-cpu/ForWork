@@ -9,3 +9,4 @@
 23:43 06 editor pass_with_edits 4.29, 15 edits applied; r2 written
 23:45 07b icp-panel-chair complete; FAST; weighted enquire 2.3 (trust 3.8, clarity 4.0); revise; 2 must_fix (early primary CTA moved below table, 'payments' secondary line reworded to claims wording), 12 exact edits with edit_order; opening order kept per person's ruling; business items deferred; next luxury-writer
 23:45 07 panel revise, weighted enquire 2.3; 12 edits applied in order; 08-final round 3 written
+23:46 09 cro-specialist complete; FAST; review only, 08-final unchanged; 4 tracked links each once (primary below at-a-glance table L46, secondary after reception L164, magnet /magazine L190, closing L224); no markers, prices or legal-paperwork claims; validate All valid; next distribution

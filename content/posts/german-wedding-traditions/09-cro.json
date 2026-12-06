@@ -1,0 +1,65 @@
+{
+  "agent": "cro-specialist",
+  "task_id": "german-wedding-traditions",
+  "stage": "09",
+  "status": "complete",
+  "round": 1,
+  "inputs_used": [
+    "content/posts/german-wedding-traditions/00-input.json",
+    "content/posts/german-wedding-traditions/01-brief.json",
+    "content/posts/german-wedding-traditions/07-panel.json",
+    "content/posts/german-wedding-traditions/08-final.md",
+    "content-system/seo/link-map.csv",
+    "content-system/schemas/09-cro.schema.json",
+    "content-system/schemas/envelope.schema.json",
+    "content-system/README.md",
+    "CLAUDE.md"
+  ],
+  "payload": {
+    "journey_stage": "dreaming",
+    "primary_cta": {
+      "text": "Wedded Concierge",
+      "link": "/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=german-wedding-traditions&utm_content=primary",
+      "placement": "08-final.md line 46: inline anchor in the sentence directly below the 'German wedding traditions at a glance' table, before the H2 'German pre-wedding traditions' (moved below the table per panel must_fix E3/E5). Lead-in: 'If you are weighing which of these customs to bring to a wedding abroad, start the conversation through Wedded Concierge.'"
+    },
+    "secondary_cta": {
+      "text": "Wedded Concierge",
+      "subtext": "One Wedded Advisor, your time zone, AUD, inclusions confirmed in writing before you commit.",
+      "link": "/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=german-wedding-traditions&utm_content=secondary",
+      "placement": "08-final.md line 164: end of 'Games and customs at the celebration' (after the shoe auction, bouquet and midnight cake H3), before H2 'After the wedding'. Copy reworded per panel E11 to claims wording; no 'payments' or legal paperwork claim."
+    },
+    "lead_magnet": {
+      "name": "Wedded Wonderland magazine",
+      "link": "/magazine?utm_source=blog&utm_medium=content&utm_campaign=german-wedding-traditions&utm_content=magnet",
+      "placement": "08-final.md line 190: after the regional section 'How traditions differ across Bavaria, the north and Austria', before 'Frequently asked questions'. Anchor 'read the Wedded Wonderland magazine'.",
+      "exists": true
+    },
+    "tracking": [
+      "/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=german-wedding-traditions&utm_content=primary (line 46, once)",
+      "/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=german-wedding-traditions&utm_content=secondary (line 164, once)",
+      "/magazine?utm_source=blog&utm_medium=content&utm_campaign=german-wedding-traditions&utm_content=magnet (line 190, once)",
+      "/wonderland-concierge?utm_source=blog&utm_medium=content&utm_campaign=german-wedding-traditions&utm_content=closing (line 224, once; closing paragraph of 'Choosing the German customs to keep', subtext 'The fee is agreed in writing before any work begins.')"
+    ],
+    "rationale": "Reviewed only; 08-final.md not edited. Four tracked links, each UTM once, order primary, secondary, magnet, closing, which fixes the live page's duplicated 'secondary'. All anchors are 'Wedded Concierge' except the magnet; no exclamation marks, no 'click here', no 'free'. No <!-- CTA --> marker comments added (none present, none wanted). Primary sits after the reader has seen the full when/custom table, answering the panel's 'too early' reaction from planner_couple, sceptic and search_visitor. Secondary follows the reception games, where the venue question (curfew, what can be hosted) peaks, and uses claims wording only. Closing carries the verbatim brand claim plus 'fee agreed in writing', which the sceptic accepted. No line says or implies the Advisor handles legal paperwork or confirms requirements; legal steps route to /destination-weddings/getting-married-in-germany. Both targets exist in link-map.csv. services.md would make /magazine primary at dreaming stage; the person set /wonderland-concierge primary, so magazine stays the magnet. Remaining enquiry gap (commission, deposits, contracts) is business proof deferred by the person and not fixable with CTA copy."
+  },
+  "self_qa": {
+    "checks": [
+      {"check": "Each UTM appears exactly once, campaign = slug, source blog, medium content", "pass": true, "note": "grep: 4 utm_ links"},
+      {"check": "Primary before secondary, then closing; magnet present", "pass": true},
+      {"check": "Targets exist in link-map.csv", "pass": true, "note": "/wonderland-concierge row 656, /magazine row 307"},
+      {"check": "No added links, marker comments, prices or business details", "pass": true},
+      {"check": "No claim the Advisor handles legal paperwork or confirms requirements", "pass": true},
+      {"check": "CTA text <= 6 words, no exclamation mark, no 'click here'", "pass": true},
+      {"check": "08-final.md unchanged", "pass": true}
+    ],
+    "confidence": 0.9
+  },
+  "open_questions": [],
+  "assumptions": [
+    "utm_content=magnet (per CRO UTM format and the task) is used rather than the brief's 'magazine'; 08-final.md already uses 'magnet'.",
+    "The closing CTA is recorded in tracking and rationale because the schema has no closing_cta field."
+  ],
+  "verify_items": [],
+  "tools_used": ["Bash"],
+  "next_agent": ["distribution"]
+}
