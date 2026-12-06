@@ -17,3 +17,7 @@
 - Broken link: /expert-advice/wedding-traditions is 404 (remove). RETRO-LINK: /expert-advice/what-happens-in-a-wedding-ceremony links the old URL.
 - Zoho WC3-T1594 (do not publish; Review for JJ). WC3-T500 /trending/filipino-wedding would cannibalise: recommend closing.
 - Byline: Joseph assumed to be Joseph Joshua Ngushual (JOSEPH-CONFIRM).
+
+## 23:55 check-in
+- Research at 25 facts with a live page audit; sources for superstitions, sponsors, civil ceremonies (PSA), ceremony rites, Smartraveller and our legal page. Family Code not yet in. Writer v1 started on saved facts with an inline brief; the researcher keeps adding.
+- New domains to approve: psa.gov.ph, archium.ateneo.edu, folklore.usc.edu (DOMAINS-ADD).
