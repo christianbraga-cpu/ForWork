@@ -7,3 +7,5 @@
 23:42 06 editor complete round 1; avg 4.29 (min 4); pass_with_edits; 15 edits: opening line 'one language for the vows, another for the jokes' cut (not in Carlie and Markus feature), celebrant/timing/scissors/morning claims trimmed, Brauchwiki/The Local/BR linked at claims in 7 sections; 0 banned, 0 dashes; no blocking issues; next icp-reader
 23:42 06 editor pass_with_edits 4.29, 15 edits applied; r2 written
 23:43 06 editor pass_with_edits 4.29, 15 edits applied; r2 written
+23:45 07b icp-panel-chair complete; FAST; weighted enquire 2.3 (trust 3.8, clarity 4.0); revise; 2 must_fix (early primary CTA moved below table, 'payments' secondary line reworded to claims wording), 12 exact edits with edit_order; opening order kept per person's ruling; business items deferred; next luxury-writer
+23:45 07 panel revise, weighted enquire 2.3; 12 edits applied in order; 08-final round 3 written
