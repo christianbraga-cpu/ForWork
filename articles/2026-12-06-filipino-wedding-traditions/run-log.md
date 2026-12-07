@@ -33,3 +33,8 @@
 - Accuracy 3.8 (C-11 ritual kinship overreach; C-30 mayors need L-07). SEO 4.0 (modern H2, meta, gift FAQ, superstitions as H3s, cut about 170 words). Reader (multicultural family): relevance 4, trust 3, clarity 4, would enquire 3; wants first-hand voice, rite meanings, sponsor detail, visas, food.
 - Conditional items wait on research (sent to the researcher): rite meanings, sponsor pairs, who-pays norm, sukob and a death, courtship, visas, food, L-07, USC permalinks.
 - Rejected: Wedded World link; team Filipino wedding count; amounts.
+
+## Writer v2 (done), copy editor started
+- 03-draft-v2.md: 2,571 reader words by script (copy editor trims to 2,400 to 2,480), 0 dashes, 0 placeholders, YAML ok (44 claims, 27 links).
+- Only the visa facts landed (European Commission Schengen page; home-affairs.ec.europa.eu added to DOMAINS-ADD). Fallbacks used for rite meanings, sponsor pairs, who-pays norm, sukob and a death, courtship, food, L-07 (mayors) and USC permalinks; all logged as open items.
+- Researcher stopped: held on an MCP permission prompt again; remaining gaps logged.
