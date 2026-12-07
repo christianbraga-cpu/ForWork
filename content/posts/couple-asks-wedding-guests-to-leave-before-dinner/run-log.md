@@ -4,3 +4,4 @@
 03:14 03 planner-sme complete 16 facts (11 story via Daily Dot, 5 etiquette from search text), 4 quotes, 2 verify; Reddit blocked, Apify limit hit
 - 2026-12-07T03:14:51Z orchestrator: Debrett's and Emily Post pages unreachable (DNS blocked, Apify limit used); facts 12 to 16 NOT to be used; etiquette written as our own advice
 03:30 02 seo-researcher complete; primary 'wedding guest etiquette'; title kept (52); URL free; DataForSEO; Apify blocked, report.md held in 02-seo.json
+- 2026-12-07T03:33:06Z 05 luxury-writer complete (fast, round 1): 05-draft.md ~1,810 words; facts 01 to 11 only (12 to 16 unused), Daily Dot linked, Yahoo syndication noted, unverified caveat; 4 takeaways, 6 FAQ; Concierge primary/secondary/closing + /magazine magnet; 5 image slots as comments; scan_copy clean; validate run
