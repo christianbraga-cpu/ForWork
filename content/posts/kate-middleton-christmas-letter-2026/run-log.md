@@ -1,0 +1,6 @@
+- 2026-12-07 00 orchestrator: input; urgent trending story; letter confirmed as the carol service letter from the couple's own Instagram post (6 Dec, 22:00 UTC)
+- 2026-12-07 03 orchestrator: source pack 13 facts from People (via Yahoo), Hello and the official post; Us Weekly not found; cancer links and royal children excluded
+- 2026-12-07 05 orchestrator: first draft 527 words; first-draft docx sent
+- 2026-12-07 06 editor r1: pass_with_edits (avg 4.0); 6 edits: Saturday corrected to Sunday, caption credited to their post, three Hello-close sentences reworded
+- 2026-12-07 orchestrator: 6 of 6 edits applied (08-final.md, 532 words); source pack weekday fixed; final read by orchestrator for speed
+- 2026-12-07 orchestrator: package, link map, calendar 112, backlinks, final docx, run report
