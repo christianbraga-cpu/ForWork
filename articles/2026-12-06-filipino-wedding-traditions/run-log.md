@@ -28,3 +28,8 @@
 - DOMAINS-ADD: folklore.usc.edu, archium.ateneo.edu, psa.gov.ph, officialgazette.gov.ph, inquirer.net, gmanetwork.com.
 - Fact-checker, SEO reviewer and multicultural family reader started.
 - Researcher held on an MCP permission prompt.
+
+## Reviews v1 (done), merged, writer v2 started
+- Accuracy 3.8 (C-11 ritual kinship overreach; C-30 mayors need L-07). SEO 4.0 (modern H2, meta, gift FAQ, superstitions as H3s, cut about 170 words). Reader (multicultural family): relevance 4, trust 3, clarity 4, would enquire 3; wants first-hand voice, rite meanings, sponsor detail, visas, food.
+- Conditional items wait on research (sent to the researcher): rite meanings, sponsor pairs, who-pays norm, sukob and a death, courtship, visas, food, L-07, USC permalinks.
+- Rejected: Wedded World link; team Filipino wedding count; amounts.
