@@ -358,7 +358,7 @@ Hub: `/style-advice/celebrity-engagement-rings` (LIVE: HTTP 200, og:url unchange
 | `/trending/elle-fanning-is-engaged-to-gus-wenner-and-her-proposal-photos-are-a-romantic-little-dream` | Elle Fanning Is Officially Engaged to Gus Wenner | Elle Fanning engagement news (LIVE 200, canonical unchanged, Apify 7 Dec 2026; Trending, Celebrity) |
 | `/expert-advice/how-much-should-you-spend-on-an-engagement-ring` | How Much to Spend on an Engagement Ring in 2026 | how much should you spend on an engagement ring (LIVE 200, og:url unchanged, Apify 7 Dec 2026) |
 | `/trending/elle-fanning-engagement-ring` | Elle Fanning Engagement Ring and the 2027 Ring Trend | elle fanning engagement ring | DRAFT, final ready, not published (7 Dec 2026; Zoho WC3-T1609); do not link until live |
-| `/trending/meghan-markle-christmas-wedding-song` | Meghan Markle Christmas Radio Show With Archie and Lilibet and Her Wedding Song | meghan markle | PLANNED (7 Dec 2026; slug to confirm); do not link until live |
+| `/trending/meghan-markle-christmas-wedding-song` | Meghan Markle Christmas Radio Show With Archie and Lilibet and Her Wedding Song | meghan markle | DRAFT, final ready, not published (7 Dec 2026; Zoho WC3-T1647); do not link until live |
 
 Also confirmed LIVE 7 Dec 2026 (Apify): `/expert-advice/our-favourite-engagement-rings-from-recently-engaged-celebrities` (200, og:url unchanged; breadcrumb Trending). Hubs for trending and celebrity stories: `/blog/trending` and `/blog/celebrity` (both 200; `/trending` alone is a 404).
 

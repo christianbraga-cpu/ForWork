@@ -19,3 +19,19 @@
 - Researcher stopped after about 30 minutes on a permission prompt; user said do the research directly. Read People (both stories), ABC News 2018 and BBC 2018 via Apify.
 - TASK FLAG confirmed: "Stand By Me" (Ben E. King), sung by Karen Gibson and The Kingdom Choir during the ceremony at St George's Chapel on 19 May 2018, from the west end of the chapel (ABC News 2018; Royal Family Facebook snippet; BBC). Exact order-of-service position not stated.
 - Children's message: verbatim from People (6 Dec); 11 quotes in all. Ending: People says the Sussexes plan to return to Montecito for Christmas.
+
+## Writer v1, fact-check, copy edit (done, 7 Dec 2026)
+- v1: 516 reader words. Fact-check by orchestrator against the four sources (3 fixes). SEO review skipped for speed (SEO-REVIEW open).
+- Copy editor: final.md (517 words, 0 dashes, 0 placeholders, YAML ok), publish-package.json (JSON ok, new post, Trending then Celebrity, no CTA, Article schema), chrome-upload-prompt.md (new draft only, slug check, no passwords, pending notes for unlicensed images and missing embed URLs), article.docx.
+- Trending checklist: 517 words PASS; 2 subheadings PASS; no FAQ PASS; names and news in sentence 1 PASS; source and day in sentence 2 PASS; quote in paragraph 2 PASS; first internal link in paragraph 2 PASS; /blog/trending once PASS; 3 outside links PASS; 5+ credited photos PENDING (4 unlicensed, 2 embed URLs missing); ends on what happens next (Montecito), no sales line PASS; task flag (song title and placement) CONFIRMED.
+- Link-map row: DRAFT, final ready, not published.
+
+## Must-fix before publish
+1. IMAGE-RIGHTS and IMG-CREDIT: license P-02, P-03, P-04, P-06 (Getty or PA); FEATURED-IMAGE proposed P-04.
+2. IMAGE-URL: find the Magic FM Instagram post (P-01) and the family image post (P-05); P-06 event.
+3. DOMAINS-ADD: bbc.co.uk (domains.md lists bbc.com), magic.co.uk and instagram.com for embeds. people.com already approved.
+4. TITLE-LENGTH: H1 79 chars vs 60 rule; option "Meghan Markle Christmas Radio Show and Her Wedding Song" (55).
+5. AUTHOR and CMS-URL.
+6. LINK-CHECK on the three outside links.
+7. Logged: CEREMONY-ORDER (position not stated), CHILDREN-QUOTES (People transcript), ACCENTS-OUTLETS, SEO-REVIEW, SEO-TITLE-ALT, ROYALS-CATEGORY, CATEGORIES-MD.
+8. After publish: RETRO-LINK from /trending/meghan-markle-unseen-wedding-photos. Publish as soon as ready, real date, never backdate.
