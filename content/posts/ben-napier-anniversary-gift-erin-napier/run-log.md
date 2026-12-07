@@ -1,0 +1,6 @@
+- 2026-12-07 00 orchestrator: input; trending story (TV Insider, EntertainmentNow, Movieguide in 24h)
+- 2026-12-07 03 orchestrator: source pack 10 facts; 18th anniversary (22 Nov) confirmed in Erin's and Ben's own posts; gift confirmed in the Today reel co-posted by @erinapier and @hgtv; daughters and commenters excluded
+- 2026-12-07 05 orchestrator: first draft 497 words; first-draft docx sent
+- 2026-12-07 06 editor r1: pass_with_edits (avg 4.29); 4 edits, all unsourced detail trimmed
+- 2026-12-07 orchestrator: 4 of 4 edits applied (08-final.md, 489 words)
+- 2026-12-07 orchestrator: package, link map, calendar 114, backlinks, final docx, run report
