@@ -8,3 +8,9 @@
 - Confirm (task flag): exact song title and where it played at the 2018 wedding.
 - Defaults taken: H1 kept as given; SEO title "Meghan Markle Christmas Playlist Has Her Wedding Song" (53 chars); folder and slug proposal /trending/meghan-markle-christmas-wedding-song; categories Trending then Celebrity; template blog-team/templates/trending-news.md; guide saved as trending-guide.md (same guide as the Elle Fanning story).
 - Strategist and researcher started in parallel.
+
+## Strategist (done)
+- Slug free (404, 22:21 UTC). Trending then Celebrity. Zoho WC3-T1647 (In Progress, due 8 Dec 09:30 UTC).
+- Song: "Stand By Me" (Ben E. King); Kingdom Choir covered it at the wedding (People, Stephanie Petit, 7 Dec). Show: Magic FM Perfect Playlist, Monday 7 Dec (UK time). CEREMONY-MOMENT still to confirm from an approved source.
+- 6 live internal links (unseen wedding photos story first; /blog/trending hub; reception story, do not repeat its USD 600,000 marquee figure; instrumental wedding songs; one of first dance songs pages).
+- Open: TITLE-LENGTH (H1 79; option "Meghan Markle Christmas Radio Show and Her Wedding Song", 55), SEO-TITLE-ALT, DOMAINS-ADD (magic.co.uk, instagram.com, bbc.co.uk), CHILDREN-QUOTES (secondary only), CATEGORIES-MD, RETRO-LINK (unseen photos story), no royals cluster in link-map.
