@@ -1,0 +1,6 @@
+- 2026-12-07 00 orchestrator: input; trending news; keyword corrected to "ruby barker"; person chose confirmed facts only (no ring description, no guessed proposal)
+- 2026-12-07 03 orchestrator: source pack 11 facts from Just Jared and her own Instagram post (read via Apify); mental health paragraph excluded
+- 2026-12-07 05 orchestrator: first draft 355 words; first-draft docx sent
+- 2026-12-07 06 editor r1: pass_with_edits (avg 4.0); 6 edits: trending link moved to para 2, "quick to celebrate" cut (unsourced), Drysdale VERIFY added, H2 carries keyword
+- 2026-12-07 orchestrator: 6 of 6 edits applied, 08-final.md (round 2), 358 words; final read by orchestrator for speed
+- 2026-12-07 orchestrator: package, link map, calendar 111, backlinks, final docx, run report
