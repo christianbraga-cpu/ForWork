@@ -691,7 +691,7 @@ Note (26 Nov 2026, orchestrator Firecrawl): /planning/how-to-write-wedding-vows 
 
 | URL | Page | Owns | Status |
 |---|---|---|---|
-| `/expert-advice/filipino-wedding-traditions` | Filipino Wedding Traditions (refresh, Zoho WC3-T1594) | filipino wedding traditions, filipino wedding superstitions, sukob, who pays for a filipino wedding | LIVE 200, og:url unchanged; old `/15-filipino-wedding-traditions-you-wont-believe` redirects here (final 200, code not captured): link the new URL |
+| `/expert-advice/filipino-wedding-traditions` | Filipino Wedding Traditions (refresh, Zoho WC3-T1594) | filipino wedding traditions, filipino wedding superstitions, sukob, who pays for a filipino wedding | LIVE 200, og:url unchanged; refresh final ready, not published (7 Dec 2026); old `/15-filipino-wedding-traditions-you-wont-believe` redirects here (final 200, code not captured): link the new URL |
 | `/destination-weddings/getting-married-in-philippines` | How to Get Married in the Philippines as a Foreigner | getting married in the philippines | LIVE 200, og:url unchanged |
 | `/this-filipino-couple-had-a-cozy-fall-theme-destination-wedding-in-tuscany-italy` | Andy and Erika, La Foce, Tuscany (Filipino real wedding) | (none) | LIVE 200, og:url unchanged |
 | `/expert-advice/who-pays-for-the-wedding` | Who Pays for the Wedding? Traditional and Modern Splits | who pays for the wedding (never an exact-match anchor from the Filipino page) | LIVE 200, og:url unchanged |

@@ -38,3 +38,15 @@
 - 03-draft-v2.md: 2,571 reader words by script (copy editor trims to 2,400 to 2,480), 0 dashes, 0 placeholders, YAML ok (44 claims, 27 links).
 - Only the visa facts landed (European Commission Schengen page; home-affairs.ec.europa.eu added to DOMAINS-ADD). Fallbacks used for rite meanings, sponsor pairs, who-pays norm, sukob and a death, courtship, food, L-07 (mayors) and USC permalinks; all logged as open items.
 - Researcher stopped: held on an MCP permission prompt again; remaining gaps logged.
+
+## Stage 6 (done) and delivery
+- final.md: 2,442 reader words, 0 dashes, 0 placeholders, YAML ok (44 claims, 26 links), no "complimentary" or "most couples". publish-package.json loads (slug, URL and Expert Advice primary unchanged). chrome-upload-prompt.md updates the existing post in place as a draft revision only. article.docx built.
+- link-map row: refresh final ready, not published.
+
+### Must fix before publish
+1. JOSEPH-EXPERIENCE and JOSEPH-CONFIRM: Joseph's first-hand opening line; confirm Joseph Joshua Ngushual as a CMS author; fix the "Christian Baga" author meta.
+2. DOMAINS-ADD: folklore.usc.edu, archium.ateneo.edu, psa.gov.ph, officialgazette.gov.ph, inquirer.net, gmanetwork.com, home-affairs.ec.europa.eu.
+3. LINK-CHECK: no session could reach the external hosts; check all 26 links and re-verify the Smartraveller level on publish day.
+4. Source gaps (left out, not invented): rite meanings, sponsor pairs, who-pays norm, sukob and a death, courtship, food, L-07 (mayors), USC permalinks.
+5. In the CMS: remove the two live links to /expert-advice/wedding-traditions (404); confirm the discovery_call CTA block; set dateModified; CMS-URL.
+6. After publish: RETRO-LINK on /expert-advice/what-happens-in-a-wedding-ceremony; decide WC3-T500; move WC3-T1594 to Review for JJ.
