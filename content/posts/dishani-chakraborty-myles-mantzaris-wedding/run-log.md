@@ -1,0 +1,5 @@
+- 2026-12-07 00 orchestrator: input; trending news; wedding NOT confirmed, person chose announcement-only story; deadline, lean flow
+- 2026-12-07 03 orchestrator: source pack 13 facts from PTI/Tribune, MissMalini, IBTimes, Desh Videsh; adoption excluded
+- 2026-12-07 06 editor r1: revise (avg 3.71); 8 exact edits: close implied wedding happened (must-fix), speculation cut, IBTimes adoption-slug link dropped, redirected proposal link updated, fact_13 verify marker; 380 words after edits; photos 1 of 5
+- 2026-12-07 orchestrator: applied editor 8 edits to make 08-final.md (round 2); final check done by orchestrator due to deadline
+- 2026-12-07 orchestrator: package, link map, calendar 110, backlinks, final docx, run report
