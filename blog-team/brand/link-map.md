@@ -357,7 +357,7 @@ Hub: `/style-advice/celebrity-engagement-rings` (LIVE: HTTP 200, og:url unchange
 | `/trending/post-malone-engagement-ring-for-christy-lee-is-officially-20-plus-carats` | Inside Post Malone's Engagement Ring | (single-ring spoke; LIVE 200, og:url unchanged, Apify 7 Dec 2026) |
 | `/trending/elle-fanning-is-engaged-to-gus-wenner-and-her-proposal-photos-are-a-romantic-little-dream` | Elle Fanning Is Officially Engaged to Gus Wenner | Elle Fanning engagement news (LIVE 200, canonical unchanged, Apify 7 Dec 2026; Trending, Celebrity) |
 | `/expert-advice/how-much-should-you-spend-on-an-engagement-ring` | How Much to Spend on an Engagement Ring in 2026 | how much should you spend on an engagement ring (LIVE 200, og:url unchanged, Apify 7 Dec 2026) |
-| `/trending/elle-fanning-engagement-ring` | Elle Fanning Engagement Ring and the 2027 Ring Trend | elle fanning engagement ring | PLANNED (Zoho WC3-T1609, In Progress; URL free, 404 on 7 Dec 2026); do not link until live |
+| `/trending/elle-fanning-engagement-ring` | Elle Fanning Engagement Ring and the 2027 Ring Trend | elle fanning engagement ring | DRAFT, final ready, not published (7 Dec 2026; Zoho WC3-T1609); do not link until live |
 
 Also confirmed LIVE 7 Dec 2026 (Apify): `/expert-advice/our-favourite-engagement-rings-from-recently-engaged-celebrities` (200, og:url unchanged; breadcrumb Trending). Hubs for trending and celebrity stories: `/blog/trending` and `/blog/celebrity` (both 200; `/trending` alone is a 404).
 

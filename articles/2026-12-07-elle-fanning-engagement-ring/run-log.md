@@ -24,3 +24,20 @@
 - 03-draft-v1.md: 543 reader words by script, 0 dashes, 0 placeholders, YAML ok (22 claims, 10 links: 7 internal, 3 outside). 9 quotes, first in P2. 6 photo slots, Instagram embed first. Ends on Elle's "I don't know exactly where I'll end up". No FAQ, two subheadings.
 - To verify: Yahoo cushion claim (SERP only), a Royal Asscher Facebook post said to call the ring cushion-cut, the "Our view" clarity line and the 1902 history on gia.edu.
 - Fact-checker and SEO reviewer started (couple reader skipped for news).
+
+## Reviews, v2, copy edit (done, 7 Dec 2026)
+- Fact-checker 3.6, SEO 4.0; merged.md (12 items) applied in 03-draft-v2.md (562 reader words by script, 22 claims, 9 links).
+- Copy editor: final.md (562 words, 0 dashes, 0 placeholders, YAML ok 22 claims, 9 links), publish-package.json (JSON ok, new post, Trending then Celebrity, no CTA, no FAQ schema), chrome-upload-prompt.md (new draft only, slug check first, no passwords, skips unlicensed images), article.docx, blog-team/templates/trending-news.md.
+- Trending checklist: 562 words (350 to 650) PASS; 2 subheadings PASS; no FAQ PASS; names and news in sentence 1 PASS; source and day in sentence 2 PASS; quote in first 3 paragraphs PASS; first internal link in paragraph 2 PASS; trending hub link PASS; 3 outside links PASS; 5+ credited photos PENDING (5 of 6 unlicensed); ends on Elle's quote, no sales line PASS.
+- Link-map row 360: DRAFT, final ready, not published.
+
+## Must-fix before publish
+1. CUT-OUTLET: the cushion-cut sentence and the meta's "some outlets say cushion" rest only on search snippets. Confirm an outlet (PureWow lead) or remove both lines.
+2. DOMAINS-ADD: approve whowhatwear.com, graziamagazine.com, instagram.com.
+3. IMAGE-RIGHTS: license the five Getty photos (P-02 to P-06); confirm P-06, P-03, P-04 credits; FEATURED-IMAGE (proposed P-03).
+4. AUTHOR (byline) and CMS-URL (admin URL for the upload prompt).
+5. LINK-CHECK: the three outside links and both GIA pages (blocked from this session).
+6. Single-source facts: CARAT-SINGLE-SOURCE (Blue Nile estimate), F12-SINGLE-SOURCE (The Nightingale 19 March 2027 US date).
+7. ROYAL-ASSCHER-FB unverified (story makes no claim about it); NO-RING-PHOTO (only the Instagram embed shows the ring).
+8. After publish: RETRO-LINK from the earlier Elle Fanning story; fix EARLIER-STORY-DATE (it says 3 December); IMAGE-TEAM (earlier story's downloaded Instagram images).
+9. Logged only: SEO-TITLE-ALT, CATEGORIES-MD (Trending and Celebrity not in categories.md).
