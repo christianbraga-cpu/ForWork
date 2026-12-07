@@ -8,3 +8,5 @@
 02:30 05 luxury-writer complete round 1 (fast); 05-draft.md ~2,600 words; 6 dating, 12 engaged, 4 married couples; 34 facts, 42 markers; scan_copy clean; 6 image slots needed
 02:33 06 editor complete round 1 (fast); avg 4.0 (brief_fit 3: ~2,600 words); pass_with_edits; 14 edits (2 stray ',.', 4 venue names, Kardashian attribution, 6 idea lines reframed as ours, Titmus date); 34 fact ids checked, 0 unsupported; no gossip sources, prices, rings, minors; validate.py all valid
 - 2026-12-07T02:33:20Z orchestrator: applied editor E01 to E14 to make 05-draft-r2.md (editor 4.0, pass_with_edits)
+- 2026-12-07T02:36:24Z 07b icp-panel-chair complete (fast, r2): 5 personas; weighted enquiry 1.3, trust 3.4; gate revise; 29 edits (idea lines cut to 3, Styles status line, discretion advice line, trims; ~2,540 to ~2,126 words); ',.', Kardashian, peak-season already fixed in r2; jump list not added (CMS anchors unconfirmed); validate.py all valid
+- 2026-12-07T02:36:48Z orchestrator: applied panel edits (29) in edit_order to make 08-final.md (round 3; panel gate revise, one round accepted per standing practice)
