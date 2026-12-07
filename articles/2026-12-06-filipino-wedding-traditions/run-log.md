@@ -21,3 +21,10 @@
 ## 23:55 check-in
 - Research at 25 facts with a live page audit; sources for superstitions, sponsors, civil ceremonies (PSA), ceremony rites, Smartraveller and our legal page. Family Code not yet in. Writer v1 started on saved facts with an inline brief; the researcher keeps adding.
 - New domains to approve: psa.gov.ph, archium.ateneo.edu, folklore.usc.edu (DOMAINS-ADD).
+
+## Writer v1 (done), reviews started
+- 03-draft-v1.md: 2,602 reader words by script (over the 2,500 cap; trim in v2), 0 dashes, 0 placeholders, YAML ok (41 claims, 25 links).
+- Courtship section cut (no source; COURTSHIP-SOURCE); FAQ replaced with same-sex marriage (Family Code Art. 1). Unsourced superstitions and rite meanings cut. Opening from the Tuscany real wedding only (JOSEPH-EXPERIENCE).
+- DOMAINS-ADD: folklore.usc.edu, archium.ateneo.edu, psa.gov.ph, officialgazette.gov.ph, inquirer.net, gmanetwork.com.
+- Fact-checker, SEO reviewer and multicultural family reader started.
+- Researcher held on an MCP permission prompt.
