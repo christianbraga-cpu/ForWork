@@ -1,0 +1,3 @@
+- 2026-12-07 00 orchestrator complete: input written; FAST MODE trending, NEWS FORMAT under the new trending-news guide (first story); embeds only; no FAQ, takeaways or CTAs
+- 2026-12-07 03 orchestrator complete: source pack from both pages (read via DataForSEO parse; sites DNS-blocked); 15 facts, 7 quotes; health item excluded; Royal Family caption not readable
+- 2026-12-07 01 content-strategist complete: brief written under trending-news rubric; angle designer + jewel history + Camilla reading (attributed) + bridal tiara takeaway; persona search-visitor; categories Trending > Celebrity (mapping to 'trends & celebrity' flagged); faq false; no CTA; 350-650 words

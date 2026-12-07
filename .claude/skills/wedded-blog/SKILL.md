@@ -75,3 +75,6 @@ Measured on the ring-settings run: about 25 minutes to a finished package. Use i
 5. Run the validator one last time and include its result in the report.
 6. Commit the post folder and link map on the current branch with a message like `Add draft: <title>` and push (follow the session's git instructions).
 7. Reply to the person in under 15 lines: status, draft link or package location, the top `[[VERIFY]]` items, prices to sign off, images needed, and the path to `13-run-report.md`.
+
+## Trending stories
+For type Trending, follow `content-system/rubrics/trending-news.md`: a 350 to 650 word news story with no FAQ, no Key takeaways and no CTAs. Skip the reader panel (07) and CRO (09); the editor checks the rubric's "Before you publish" list.
