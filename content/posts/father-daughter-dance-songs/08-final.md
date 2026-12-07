@@ -14,7 +14,7 @@ round: 3
 
 <!-- IMAGE SLOT featured: Landscape 3:2 photo of a bride dancing with her father at an evening reception, warm light, emotion readable, no venue or vendor branding, space for a title overlay. Current live hero (YL_01302.jpg) is the candidate only if its licence and credit can be confirmed. -->
 
-Jamila and Clint married at Ravensthorpe, an elegant manor on the South Coast, with the reception in a marquee and the dance floor out in the open beneath the stars. <!-- fact_72 --> Apart from marrying Clint, one of the special moments of Jamila's day was dancing to one of her father's favourite songs during the father daughter dance, as [our feature on Jamila and Clint's South Coast wedding](/real-wedding-a-south-coast-wedding-filled-with-stunning-florals) tells it. <!-- fact_73 -->
+Jamila and Clint married at an elegant manor on the South Coast, with the reception in a marquee and the dance floor out in the open beneath the stars. <!-- fact_72 --> Apart from marrying Clint, one of the special moments of Jamila's day was dancing to one of her father's favourite songs during the father daughter dance, as [our feature on Jamila and Clint's South Coast wedding](/real-wedding-a-south-coast-wedding-filled-with-stunning-florals) tells it. <!-- fact_73 -->
 
 That is where unique father daughter dance songs begin: with a track that already belongs to one of you. My view is simple. A song works for this dance when your father can carry it. The lyric should suit a parent rather than a partner, the tempo should suit the way he moves, and the length should suit a room that is watching rather than dancing.
 
