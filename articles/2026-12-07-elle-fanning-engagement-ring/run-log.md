@@ -19,3 +19,8 @@
 - Carat 5 to 8 only as Blue Nile's estimate (one source); USD 500K to 600K value estimate left out.
 - Photos: 9 candidates; only the Instagram post shows the ring (IMAGE-RIGHTS, photographer credits to confirm). Earlier story's images look downloaded, not embedded (IMAGE-TEAM).
 - DOMAINS-ADD: whowhatwear.com, graziamagazine.com (usmagazine.com, abcnews.com attributed in text only).
+
+## Writer v1 (done), reviews started
+- 03-draft-v1.md: 543 reader words by script, 0 dashes, 0 placeholders, YAML ok (22 claims, 10 links: 7 internal, 3 outside). 9 quotes, first in P2. 6 photo slots, Instagram embed first. Ends on Elle's "I don't know exactly where I'll end up". No FAQ, two subheadings.
+- To verify: Yahoo cushion claim (SERP only), a Royal Asscher Facebook post said to call the ring cushion-cut, the "Our view" clarity line and the 1902 history on gia.edu.
+- Fact-checker and SEO reviewer started (couple reader skipped for news).
