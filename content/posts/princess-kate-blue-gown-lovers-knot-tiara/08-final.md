@@ -4,7 +4,7 @@ slug: princess-kate-blue-gown-lovers-knot-tiara
 primary_keyword: lover's knot tiara
 meta_title: Princess Kate Wears the Lover's Knot Tiara at Windsor
 meta_description: Princess Kate wore a blue sequin Jenny Packham gown and Queen Mary's Lover's Knot Tiara to the Diplomatic Corps Reception at Windsor Castle on 1 December.
-round: 2
+round: 3
 ---
 
 # Princess Kate Blue Gown and Lover's Knot Tiara at Windsor
@@ -28,7 +28,7 @@ Emma Shacklock, royal editor at [Woman & Home](https://www.womanandhome.com/life
 
 The jewels each had a history. Her diamond collet necklace was made in 1862 as Queen Alexandra's wedding gift from the City of London, later worn by Queen Elizabeth II and loaned to Kate in 2017, according to [The Court Jeweller](https://www.thecourtjeweller.com/2026/12/the-princess-of-wales-wears-queen-alexandras-diamonds-for-the-diplomatic-reception.html). <!-- fact_20 --> Her earrings were the Queen Mother's Sapphire Tassel Earrings, sapphires and diamonds that added her something blue. <!-- fact_19 --> <!-- fact_04 -->
 
-"Her jewelry pieces all come from women who were previously married to monarchs," The Court Jeweller noted. <!-- fact_18 --> The tiara was Queen Mary's first, then Diana's. <!-- fact_18 -->
+"Her jewelry pieces all come from women who were previously married to monarchs," The Court Jeweller noted. <!-- fact_18 --> The tiara began with Queen Mary, and Diana wore it later. <!-- fact_18 -->
 
 <!-- IMAGE SLOT embed-3: Official post sharing the portrait the senior royals posed for in the Crimson Drawing Room, Windsor Castle, 1 December 2026. Platform embed only. Credit: The Royal Family (@theroyalfamily) on Instagram, or @RoyalFamily on X. -->
 
