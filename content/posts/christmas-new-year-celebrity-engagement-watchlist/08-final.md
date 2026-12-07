@@ -101,7 +101,7 @@ Read more on [Porsha Williams and Sway McKinney's engagement](/trending/porsha-w
 
 ### Halle Berry and Van Hunt
 
-[HOLA! USA reported on 6 February 2026](https://www.hola.com/us/celebrities/20260206882428/halle-berry-getting-married-van-hunt/) that Berry confirmed her engagement to musician Van Hunt on The Tonight Show with Jimmy Fallon in early February 2026. <!-- fact_20 --> She said they had been dating for close to six years, adding, "We just don't have a date". <!-- fact_21 -->
+[HOLA! USA reported on 6 February 2026](https://www.hola.com/us/celebrities/20260206882428/halle-berry-getting-married-van-hunt/) that Berry confirmed her engagement to musician Van Hunt on The Tonight Show with Jimmy Fallon. <!-- fact_20 --> She said they had been dating for close to six years, adding, "We just don't have a date". <!-- fact_21 -->
 
 For a couple who have taken their time, we would keep it small: a dozen guests and a clifftop ceremony on the Big Sur coast.
 
