@@ -1,0 +1,6 @@
+- 2026-12-07 00 orchestrator: input; urgent trending story; Monaco card read on the palace's Instagram (6 Dec 08:00 UTC); Spain card from El Progreso agency report (Monday 7 Dec); Town & Country not reachable
+- 2026-12-07 03 orchestrator: source pack 11 facts (Harper's via Yahoo, El Progreso, two palace Instagram posts); twins' outfits excluded
+- 2026-12-07 05 orchestrator: first draft 485 words; first-draft docx sent; WIP commit
+- 2026-12-07 06 editor r1: pass_with_edits (avg 4.0); 6 edits: names in first sentence, Spain credit split, translation labelled, unverifiable "first cards" line cut, Harper's phrasing removed, close now on what's next
+- 2026-12-07 orchestrator: 6 of 6 edits applied (08-final.md, 483 words); final read by orchestrator for speed
+- 2026-12-07 orchestrator: package, link map, calendar 113, backlinks, final docx, run report
