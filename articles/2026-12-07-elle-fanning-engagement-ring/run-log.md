@@ -12,3 +12,10 @@
 - Internal links confirmed (7): earlier engagement story, /blog/trending hub, /style-advice/celebrity-engagement-rings (now live), celebrity rings 2026, Zoe Kravitz story (new URL; old one redirects), Post Malone, ring budget.
 - SERP: weak organic top 3 (social posts, small news sites); page 1 contradicts itself on Asscher vs cushion and no page lays out both: our gap. Estimates (5 to 15 ct, US$500K to 1M) unconfirmed by the couple: do not state as fact.
 - DOMAINS-ADD: whowhatwear.com, graziamagazine.com (Vogue and People are approved and carry the same facts).
+
+## Research (done), writer started
+- 15 verbatim quotes (Elle 6, Dakota 1, jewellers 4, Who What Wear editor 3); none from Gus Wenner. Announcement: joint Instagram post 2 Dec 2026 US time, caption "Forever" (our earlier story says 3 Dec: EARLIER-STORY-DATE).
+- Cut: Who What Wear, Grazia and Blue Nile (via Us Weekly) say Asscher; no named source says cushion, only some outlets per the SERP (Yahoo). Default: say most reports call it Asscher, some outlets cushion, unconfirmed by the couple (CUT-ANGLE).
+- Carat 5 to 8 only as Blue Nile's estimate (one source); USD 500K to 600K value estimate left out.
+- Photos: 9 candidates; only the Instagram post shows the ring (IMAGE-RIGHTS, photographer credits to confirm). Earlier story's images look downloaded, not embedded (IMAGE-TEAM).
+- DOMAINS-ADD: whowhatwear.com, graziamagazine.com (usmagazine.com, abcnews.com attributed in text only).
