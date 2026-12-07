@@ -5,3 +5,10 @@
 - Sources: whowhatwear.com/living/wedding/elle-fanning-engagement-ring-shape; graziamagazine.com/us/?p=993962.
 - Rules: trending-guide.md in this folder (350 to 650 words, no FAQ, quote-led, 5+ credited photos, no sales ending).
 - Stage 1: strategist and researcher started.
+
+## Stage 0 (strategist, done)
+- URL /trending/elle-fanning-engagement-ring (404, free). Categories Trending primary, Celebrity secondary. Zoho WC3-T1609 (due 7 Dec 09:30 UTC).
+- SEO title default: keep the user's title "Elle Fanning Engagement Ring and the 2027 Ring Trend" (51, in range); strategist alternative "Elle Fanning Engagement Ring and the Square Cut Comeback" (56) logged as SEO-TITLE-ALT. Meta 149.
+- Internal links confirmed (7): earlier engagement story, /blog/trending hub, /style-advice/celebrity-engagement-rings (now live), celebrity rings 2026, Zoe Kravitz story (new URL; old one redirects), Post Malone, ring budget.
+- SERP: weak organic top 3 (social posts, small news sites); page 1 contradicts itself on Asscher vs cushion and no page lays out both: our gap. Estimates (5 to 15 ct, US$500K to 1M) unconfirmed by the couple: do not state as fact.
+- DOMAINS-ADD: whowhatwear.com, graziamagazine.com (Vogue and People are approved and carry the same facts).

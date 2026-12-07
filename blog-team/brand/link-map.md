@@ -339,7 +339,7 @@ No Jamaica destination page found (open item JAMAICA-PAGE; the home page meta me
 
 ## 9. Rings and Jewellery cluster (Firecrawl map, 27 Oct 2026)
 
-Hub: `/style-advice/celebrity-engagement-rings` (in production). Spokes:
+Hub: `/style-advice/celebrity-engagement-rings` (LIVE: HTTP 200, og:url unchanged, published 29 Oct 2026; Apify, 7 Dec 2026). Spokes:
 
 | URL | Title | Owns |
 |---|---|---|
@@ -352,8 +352,14 @@ Hub: `/style-advice/celebrity-engagement-rings` (in production). Spokes:
 | `/expert-advice/proposal-ideas` | 30 Proposal Ideas | proposal ideas |
 | `/top-22-proposal-destinations-around-the-world` | Top 22 Proposal Destinations Around the World | proposal destinations |
 | `/10-reasons-to-say-yes-to-a-lab-grown-diamond-engagement-ring` | Lab-Grown Diamond Engagement Ring | lab grown diamond engagement ring |
-| `/inside-zo-kravitzs-500k-engagement-ring-from-harry-styles` | Inside Zoe Kravitz's Engagement Ring | (single-ring spoke) |
-| `/trending/post-malone-engagement-ring-for-christy-lee-is-officially-20-plus-carats` | Inside Post Malone's Engagement Ring | (single-ring spoke) |
+| `/inside-zo-kravitzs-500k-engagement-ring-from-harry-styles` | Inside Zoe Kravitz's Engagement Ring (REDIRECT) | REDIRECTS to `/trending/harry-styles-and-zo-kravitz-engagement-confirmed-after-ring-sighting` (Apify, 7 Dec 2026); link the target, not this URL |
+| `/trending/harry-styles-and-zo-kravitz-engagement-confirmed-after-ring-sighting` | Is Harry Styles Engaged? Yes, to Zoë Kravitz, Since April | is harry styles engaged (LIVE 200, og:url unchanged, Apify 7 Dec 2026; Trending, Celebrity, Engagement) |
+| `/trending/post-malone-engagement-ring-for-christy-lee-is-officially-20-plus-carats` | Inside Post Malone's Engagement Ring | (single-ring spoke; LIVE 200, og:url unchanged, Apify 7 Dec 2026) |
+| `/trending/elle-fanning-is-engaged-to-gus-wenner-and-her-proposal-photos-are-a-romantic-little-dream` | Elle Fanning Is Officially Engaged to Gus Wenner | Elle Fanning engagement news (LIVE 200, canonical unchanged, Apify 7 Dec 2026; Trending, Celebrity) |
+| `/expert-advice/how-much-should-you-spend-on-an-engagement-ring` | How Much to Spend on an Engagement Ring in 2026 | how much should you spend on an engagement ring (LIVE 200, og:url unchanged, Apify 7 Dec 2026) |
+| `/trending/elle-fanning-engagement-ring` | Elle Fanning Engagement Ring and the 2027 Ring Trend | elle fanning engagement ring | PLANNED (Zoho WC3-T1609, In Progress; URL free, 404 on 7 Dec 2026); do not link until live |
+
+Also confirmed LIVE 7 Dec 2026 (Apify): `/expert-advice/our-favourite-engagement-rings-from-recently-engaged-celebrities` (200, og:url unchanged; breadcrumb Trending). Hubs for trending and celebrity stories: `/blog/trending` and `/blog/celebrity` (both 200; `/trending` alone is a 404).
 
 ## Average wedding cost cluster (Firecrawl map, 19 Nov 2026)
 | URL | Title | Keyword it appears to own |
@@ -592,6 +598,7 @@ Possible broken link (for the web team): the party ideas page links `/expert-adv
 - Expert Advice category: `/expert-advice/<slug>` (confirmed by the user, 13 Nov 2026).
 - Travel Guides category: `/travel-guides/<slug>` (confirmed by the user, 15 Nov 2026).
 - Honeymoon Ideas category: `/honeymoon-ideas/<slug>` (confirmed by the user, 16 Nov 2026).
+- Trending category: `/trending/<slug>`, primary category Trending, secondary Celebrity (confirmed from live trending stories and Zoho WC3-T1609 website_category 'Trending (/trending/)', 7 Dec 2026). Category hub `/blog/trending`.
 - Other categories: TO CONFIRM.
 
 ## Blog articles written by this team
