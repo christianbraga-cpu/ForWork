@@ -1,0 +1,7 @@
+- 2026-12-08 00 orchestrator: plan approved; person chose Commons place photos plus a licensed cover, and children named with ages
+- 2026-12-08 03 orchestrator: source pack 15 facts (People via AOL UK, Hello! exclusive and first report, 4 Commons licences); Apify over monthly limit, Instagram feeds not checked; Express page not parseable
+- 2026-12-08 05 orchestrator: first draft; first-draft docx sent
+- 2026-12-08 06 editor r1: revise (3.57); 6 edits; 5 applied, H1 kept as the person's headline
+- 2026-12-08 orchestrator: r2 draft (sections restructured, both outlets named on the meal day, more sourced detail)
+- 2026-12-08 06 editor r2: pass_with_edits (4.14); 1 edit applied; 08-final.md 502 body words
+- 2026-12-08 orchestrator: package, link map, calendar 115, backlinks, final docx, run report
