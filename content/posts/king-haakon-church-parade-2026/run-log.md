@@ -1,0 +1,5 @@
+- 2026-12-08 00 orchestrator: fast trending run; tradition, date and King Harald context confirmed from Town & Country, Hola and NTB before writing
+- 2026-12-08 03 orchestrator: source pack 16 facts (Town & Country, Hola, NTB, 4 Commons licences); Apify over monthly limit, royal house Instagram not checked; Mette-Marit's medical leave excluded
+- 2026-12-08 05 orchestrator: first draft 400 words; first-draft docx sent
+- 2026-12-08 06 editor: pass_with_edits (4.07); 5 edits applied; 08-final.md 418 body words
+- 2026-12-08 orchestrator: package, link map, calendar 116, backlinks, final docx, run report
