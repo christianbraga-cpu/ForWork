@@ -1,0 +1,5 @@
+- 2026-12-10 00 orchestrator: plan approved (two stories; Joseph byline); rumour labelled as one Kim denied
+- 2026-12-10 03 orchestrator: source pack 11 facts (People via Yahoo, 3 Commons licences); Moakler allegation excluded; no live WW Kourtney and Travis wedding story
+- 2026-12-10 05 orchestrator: first draft 390 words; first-draft docx sent
+- 2026-12-10 06 editor: pass_with_edits (4.07); 6 edits applied; 08-final.md 364 body words
+- 2026-12-10 orchestrator: package, link map, calendar 117, backlinks, final docx, run report
