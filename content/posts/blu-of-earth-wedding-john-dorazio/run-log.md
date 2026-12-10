@@ -1,0 +1,5 @@
+- 2026-12-10 00 orchestrator: plan from brief (Joseph byline); groom spelt D'Orazio per Heavy
+- 2026-12-10 03 orchestrator: source pack 12 facts (Heavy, The Big Lead via Yahoo, 3 Commons licences, 2 live-page checks); couple's posts not verifiable
+- 2026-12-10 05 orchestrator: first draft 365 words; first-draft docx sent
+- 2026-12-10 06 editor: pass_with_edits (4.0); 6 edits applied; 08-final.md 359 body words (one wedding-angle sentence added after the edits to meet the 350 floor)
+- 2026-12-10 orchestrator: package, link map, calendar 119, backlinks, final docx, run report
