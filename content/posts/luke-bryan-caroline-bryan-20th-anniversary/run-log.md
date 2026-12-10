@@ -1,0 +1,5 @@
+- 2026-12-10 00 orchestrator: plan approved (second of two stories; Joseph byline); wedding date and place and both captions confirmed via People
+- 2026-12-10 03 orchestrator: source pack 13 facts (People via Yahoo, People timeline, E!, 3 Commons licences); People.com not parseable directly
+- 2026-12-10 05 orchestrator: first draft 402 words; first-draft docx sent
+- 2026-12-10 06 editor: pass_with_edits (4.07); 5 edits plus 1 orchestrator edit; editor's removal of the Trista link and the china line overridden (both pages live, added as fact_14 and fact_15); 08-final.md 418 body words
+- 2026-12-10 orchestrator: package, link map, calendar 118, backlinks, final docx, run report
