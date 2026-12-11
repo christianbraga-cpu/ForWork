@@ -1,0 +1,5 @@
+- 2026-12-11 00 orchestrator: plan approved; quotes confirmed from the episode's YouTube captions; 2008 marriage from NBC News
+- 2026-12-11 03 orchestrator: source pack 13 facts (captions, Page Six and HELLO via Yahoo, NBC News 2008, 3 Commons licences, live-page checks); MSN page not parseable
+- 2026-12-11 05 orchestrator: first draft 402 words; first-draft docx sent
+- 2026-12-11 06 editor: pass_with_edits (4.0); 7 edits applied, 2 adjusted (Page Six credit kept, Trending link added to paragraph 1, HELLO credit moved to paragraph 3); 08-final.md 390 body words
+- 2026-12-11 orchestrator: package, link map, calendar 120, backlinks, final docx, run report
